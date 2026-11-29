@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://colleague-composite-monster-registrar.trycloudflare.com",
-  "httpUrl": "https://colleague-composite-monster-registrar.trycloudflare.com",
-  "updatedAt": "2026-11-29T18:27:57.250Z",
-  "expiresAt": "2026-12-29T18:27:57.250Z",
-  "nonce": "7c89bdaf0a6ad276eae6f346f5d9f5ab",
+  "wsUrl": "wss://franklin-harley-forget-rfc.trycloudflare.com",
+  "httpUrl": "https://franklin-harley-forget-rfc.trycloudflare.com",
+  "updatedAt": "2026-11-29T18:38:24.451Z",
+  "expiresAt": "2026-12-29T18:38:24.451Z",
+  "nonce": "c57f83be1e7002ee058001df0c40a43e",
   "payload": {
-    "wsUrl": "wss://colleague-composite-monster-registrar.trycloudflare.com",
-    "httpUrl": "https://colleague-composite-monster-registrar.trycloudflare.com",
-    "issuedAt": "2026-11-29T18:27:57.250Z",
-    "expiresAt": "2026-12-29T18:27:57.250Z",
-    "nonce": "7c89bdaf0a6ad276eae6f346f5d9f5ab"
+    "wsUrl": "wss://franklin-harley-forget-rfc.trycloudflare.com",
+    "httpUrl": "https://franklin-harley-forget-rfc.trycloudflare.com",
+    "issuedAt": "2026-11-29T18:38:24.451Z",
+    "expiresAt": "2026-12-29T18:38:24.451Z",
+    "nonce": "c57f83be1e7002ee058001df0c40a43e"
   },
-  "signature": "uIcHGaAvF8DkdJL6Vd+Bg+xd+4jUwa0TulrLZNaFLJv6aaE7hgadxHNkt27Z54oCgdXj+ELR83sN4yCwUyy+LA==",
+  "signature": "U1tvF+B2FAz1DeSiYV6tali8CVOZaS3lBWRGo2jmN2rNiPTCeb1n7iBKpW+fLsY2kXFJfnM7D8rlHofqPa7RZw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

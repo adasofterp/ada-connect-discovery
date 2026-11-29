@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://urw-push-glass-rebel.trycloudflare.com",
-  "httpUrl": "https://urw-push-glass-rebel.trycloudflare.com",
-  "updatedAt": "2026-11-29T17:36:36.565Z",
-  "expiresAt": "2026-12-29T17:36:36.565Z",
-  "nonce": "96a3aae6d716b918e8f1c940bac5a5c6",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-11-29T17:57:31.024Z",
+  "expiresAt": "2026-12-29T17:57:31.024Z",
+  "nonce": "268f22b6c8be2e772c3e69e76168eded",
   "payload": {
-    "wsUrl": "wss://urw-push-glass-rebel.trycloudflare.com",
-    "httpUrl": "https://urw-push-glass-rebel.trycloudflare.com",
-    "issuedAt": "2026-11-29T17:36:36.565Z",
-    "expiresAt": "2026-12-29T17:36:36.565Z",
-    "nonce": "96a3aae6d716b918e8f1c940bac5a5c6"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-11-29T17:57:31.024Z",
+    "expiresAt": "2026-12-29T17:57:31.024Z",
+    "nonce": "268f22b6c8be2e772c3e69e76168eded"
   },
-  "signature": "G8gDjkg+iM7g36fjmK3KjbtSlP3g+XBioBjUDovVawxqmBFgSH1CAAc9MEwlyRdPZcn0UbKRPrfG8aptj5fTTQ==",
+  "signature": "qDzBevZGi0wfR8ZoJZNb+mXSzCSlPAWDDGrcnfIswXteGC/dR8GwxUuxgYSeAqsMNYfa/97vLByldcAxvsUrfQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

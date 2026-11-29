@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://floral-region-vpn-attempt.trycloudflare.com",
-  "httpUrl": "https://floral-region-vpn-attempt.trycloudflare.com",
-  "updatedAt": "2026-11-29T17:26:04.295Z",
-  "expiresAt": "2026-12-29T17:26:04.295Z",
-  "nonce": "7c759f75b5f20dddb8ed669b335ef489",
+  "wsUrl": "wss://urw-push-glass-rebel.trycloudflare.com",
+  "httpUrl": "https://urw-push-glass-rebel.trycloudflare.com",
+  "updatedAt": "2026-11-29T17:36:36.565Z",
+  "expiresAt": "2026-12-29T17:36:36.565Z",
+  "nonce": "96a3aae6d716b918e8f1c940bac5a5c6",
   "payload": {
-    "wsUrl": "wss://floral-region-vpn-attempt.trycloudflare.com",
-    "httpUrl": "https://floral-region-vpn-attempt.trycloudflare.com",
-    "issuedAt": "2026-11-29T17:26:04.295Z",
-    "expiresAt": "2026-12-29T17:26:04.295Z",
-    "nonce": "7c759f75b5f20dddb8ed669b335ef489"
+    "wsUrl": "wss://urw-push-glass-rebel.trycloudflare.com",
+    "httpUrl": "https://urw-push-glass-rebel.trycloudflare.com",
+    "issuedAt": "2026-11-29T17:36:36.565Z",
+    "expiresAt": "2026-12-29T17:36:36.565Z",
+    "nonce": "96a3aae6d716b918e8f1c940bac5a5c6"
   },
-  "signature": "H1bCw4XApf88wgslQK2HgzYO8H+N7Rw4ChSM63iW/9t0J6tSWT3MpOExrWe4IOMy7qVX81PGNUnq0+hMm89Mxg==",
+  "signature": "G8gDjkg+iM7g36fjmK3KjbtSlP3g+XBioBjUDovVawxqmBFgSH1CAAc9MEwlyRdPZcn0UbKRPrfG8aptj5fTTQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

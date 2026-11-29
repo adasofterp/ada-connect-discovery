@@ -1,17 +1,17 @@
 {
   "wsUrl": "wss://depends-native-auction-journal.trycloudflare.com",
   "httpUrl": "https://depends-native-auction-journal.trycloudflare.com",
-  "updatedAt": "2026-11-29T19:15:45.426Z",
-  "expiresAt": "2026-12-29T19:15:45.426Z",
-  "nonce": "c6feae75502053045e4d8e6e725e3f2a",
+  "updatedAt": "2026-11-29T21:20:48.742Z",
+  "expiresAt": "2026-12-29T21:20:48.742Z",
+  "nonce": "2d21746a169b8f3de5393d98802af10d",
   "payload": {
     "wsUrl": "wss://depends-native-auction-journal.trycloudflare.com",
     "httpUrl": "https://depends-native-auction-journal.trycloudflare.com",
-    "issuedAt": "2026-11-29T19:15:45.426Z",
-    "expiresAt": "2026-12-29T19:15:45.426Z",
-    "nonce": "c6feae75502053045e4d8e6e725e3f2a"
+    "issuedAt": "2026-11-29T21:20:48.742Z",
+    "expiresAt": "2026-12-29T21:20:48.742Z",
+    "nonce": "2d21746a169b8f3de5393d98802af10d"
   },
-  "signature": "X5ZaNAQjvXjlaMYrWVtXbvHmCPGZygy4BtKbF5lyeq0G7AigGnf0C5yBgKkfJ46SrtR9Ks7iBIl9da4ynYBk+A==",
+  "signature": "rsFcdwbiDFkyZ3USU5sD+Nq2RUT4NpqpEw1f44OlinIzxX9jrACZqzpGi18XaVlSFTApuLVWzmiTm86YrQX6Gg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

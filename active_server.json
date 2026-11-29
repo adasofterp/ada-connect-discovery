@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://juvenile-friend-discussed-lynn.trycloudflare.com",
-  "httpUrl": "https://juvenile-friend-discussed-lynn.trycloudflare.com",
-  "updatedAt": "2026-11-29T06:05:10.431Z",
-  "expiresAt": "2026-12-29T06:05:10.431Z",
-  "nonce": "24770d238584fff867d591277bcfdbb9",
+  "wsUrl": "wss://sydney-munich-robot-bands.trycloudflare.com",
+  "httpUrl": "https://sydney-munich-robot-bands.trycloudflare.com",
+  "updatedAt": "2026-11-29T06:05:42.744Z",
+  "expiresAt": "2026-12-29T06:05:42.744Z",
+  "nonce": "ab2b3271a5f5c5e1a6252e18b7ce0667",
   "payload": {
-    "wsUrl": "wss://juvenile-friend-discussed-lynn.trycloudflare.com",
-    "httpUrl": "https://juvenile-friend-discussed-lynn.trycloudflare.com",
-    "issuedAt": "2026-11-29T06:05:10.431Z",
-    "expiresAt": "2026-12-29T06:05:10.431Z",
-    "nonce": "24770d238584fff867d591277bcfdbb9"
+    "wsUrl": "wss://sydney-munich-robot-bands.trycloudflare.com",
+    "httpUrl": "https://sydney-munich-robot-bands.trycloudflare.com",
+    "issuedAt": "2026-11-29T06:05:42.744Z",
+    "expiresAt": "2026-12-29T06:05:42.744Z",
+    "nonce": "ab2b3271a5f5c5e1a6252e18b7ce0667"
   },
-  "signature": "WRrR5WTfRjtJgKO/gIQ0R7fERoh8TvrFPuBjFIBunhZbXi+v+SqV1nKU75CiRS4kXGSX8zkRM4GDIZ2Nqw8afA==",
+  "signature": "6N/DhpHKOPtra1Eq7aQX+A0D1UJKXcgQXogi0Ff+sL0Gvso5FIrKZ16900F2g56v5LsrN6uoRgqpGAfmnUQ87Q==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

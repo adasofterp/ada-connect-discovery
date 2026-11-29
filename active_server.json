@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://quickly-animated-beaver-long.trycloudflare.com",
-  "httpUrl": "https://quickly-animated-beaver-long.trycloudflare.com",
-  "updatedAt": "2026-11-29T22:44:03.141Z",
-  "expiresAt": "2026-12-29T22:44:03.141Z",
-  "nonce": "986315a02db27c190b49a4d101371d9e",
+  "wsUrl": "wss://activities-give-award-heaven.trycloudflare.com",
+  "httpUrl": "https://activities-give-award-heaven.trycloudflare.com",
+  "updatedAt": "2026-11-29T23:15:19.812Z",
+  "expiresAt": "2026-12-29T23:15:19.812Z",
+  "nonce": "cfbffd4dfd8908b375296d859a4890b0",
   "payload": {
-    "wsUrl": "wss://quickly-animated-beaver-long.trycloudflare.com",
-    "httpUrl": "https://quickly-animated-beaver-long.trycloudflare.com",
-    "issuedAt": "2026-11-29T22:44:03.141Z",
-    "expiresAt": "2026-12-29T22:44:03.141Z",
-    "nonce": "986315a02db27c190b49a4d101371d9e"
+    "wsUrl": "wss://activities-give-award-heaven.trycloudflare.com",
+    "httpUrl": "https://activities-give-award-heaven.trycloudflare.com",
+    "issuedAt": "2026-11-29T23:15:19.812Z",
+    "expiresAt": "2026-12-29T23:15:19.812Z",
+    "nonce": "cfbffd4dfd8908b375296d859a4890b0"
   },
-  "signature": "YdrvrMy/na9ezC8h4dh/FoSXpl+gAfONlToxyqUDzAgdZ2nhCVyd1v3exdiEHmEWpgfg4ep0+pxCTBafGTp25Q==",
+  "signature": "mYmbXUH0WwDM5DWzsvAThkbfp+xSGIArWG7Urkq+aBwomgnPcCFS98vrTklBpHdNLGmGlZDhu9Zv7i6SCK1DEQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

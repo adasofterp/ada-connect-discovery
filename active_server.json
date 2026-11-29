@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://identified-professionals-portraits-readings.trycloudflare.com",
-  "httpUrl": "https://identified-professionals-portraits-readings.trycloudflare.com",
-  "updatedAt": "2026-11-29T16:15:15.300Z",
-  "expiresAt": "2026-12-29T16:15:15.300Z",
-  "nonce": "4325d81f94547e3adb8c2b466c373ca3",
+  "wsUrl": "wss://pics-naturally-trained-pmc.trycloudflare.com",
+  "httpUrl": "https://pics-naturally-trained-pmc.trycloudflare.com",
+  "updatedAt": "2026-11-29T16:25:40.192Z",
+  "expiresAt": "2026-12-29T16:25:40.192Z",
+  "nonce": "0ff27efde8535d9613a072bc00838823",
   "payload": {
-    "wsUrl": "wss://identified-professionals-portraits-readings.trycloudflare.com",
-    "httpUrl": "https://identified-professionals-portraits-readings.trycloudflare.com",
-    "issuedAt": "2026-11-29T16:15:15.300Z",
-    "expiresAt": "2026-12-29T16:15:15.300Z",
-    "nonce": "4325d81f94547e3adb8c2b466c373ca3"
+    "wsUrl": "wss://pics-naturally-trained-pmc.trycloudflare.com",
+    "httpUrl": "https://pics-naturally-trained-pmc.trycloudflare.com",
+    "issuedAt": "2026-11-29T16:25:40.192Z",
+    "expiresAt": "2026-12-29T16:25:40.192Z",
+    "nonce": "0ff27efde8535d9613a072bc00838823"
   },
-  "signature": "Nh6iPoYKjYy+cZouUs8GsoYU8S9yS93/M27gzCr7QHN4bQlozZLehq7hAeO4t3cYlLcaSGVcWNkjlUtgfpFlDA==",
+  "signature": "OsTIv9paEHnqHjY5Te0ipVWXCmDJJPl1rYJZ66/kFTgNSlAkXo5cHzDAAvFfhTA23KnEg1mU0sikYasDK47I5w==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
   "wsUrl": "wss://housewares-outdoor-formed-plastic.trycloudflare.com",
   "httpUrl": "https://housewares-outdoor-formed-plastic.trycloudflare.com",
-  "updatedAt": "2026-11-29T13:08:48.801Z",
-  "expiresAt": "2026-12-29T13:08:48.801Z",
-  "nonce": "42ad35248b9cc406404c651cc1e68930",
+  "updatedAt": "2026-11-29T13:17:39.659Z",
+  "expiresAt": "2026-12-29T13:17:39.659Z",
+  "nonce": "e64706f04863943acefb72cd55546893",
   "payload": {
     "wsUrl": "wss://housewares-outdoor-formed-plastic.trycloudflare.com",
     "httpUrl": "https://housewares-outdoor-formed-plastic.trycloudflare.com",
-    "issuedAt": "2026-11-29T13:08:48.801Z",
-    "expiresAt": "2026-12-29T13:08:48.801Z",
-    "nonce": "42ad35248b9cc406404c651cc1e68930"
+    "issuedAt": "2026-11-29T13:17:39.659Z",
+    "expiresAt": "2026-12-29T13:17:39.659Z",
+    "nonce": "e64706f04863943acefb72cd55546893"
   },
-  "signature": "prKCnr0UBbPjqW+A04oBgCrwoI1h+dc4DrGc1INDItRnTnAuL+Zy+EVoyYtCjbV0+R3ZaahSEW0uhMtVquuTdw==",
+  "signature": "s4p+ySVYuzCN820R1ncdpNyVs8SKhxklEGBBm+vTE3nvlPlDBzWJcBXez/Lhnl7l7cmO1pEgIBPqEYGHrLwrEA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

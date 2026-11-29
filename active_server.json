@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://sydney-munich-robot-bands.trycloudflare.com",
-  "httpUrl": "https://sydney-munich-robot-bands.trycloudflare.com",
-  "updatedAt": "2026-11-29T09:17:39.640Z",
-  "expiresAt": "2026-12-29T09:17:39.640Z",
-  "nonce": "c72ea0d39713f27f70b0c0ae5eddac42",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-11-29T13:08:41.281Z",
+  "expiresAt": "2026-12-29T13:08:41.281Z",
+  "nonce": "d5073d7e64cf85979e1c89ee3f9f0f40",
   "payload": {
-    "wsUrl": "wss://sydney-munich-robot-bands.trycloudflare.com",
-    "httpUrl": "https://sydney-munich-robot-bands.trycloudflare.com",
-    "issuedAt": "2026-11-29T09:17:39.640Z",
-    "expiresAt": "2026-12-29T09:17:39.640Z",
-    "nonce": "c72ea0d39713f27f70b0c0ae5eddac42"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-11-29T13:08:41.281Z",
+    "expiresAt": "2026-12-29T13:08:41.281Z",
+    "nonce": "d5073d7e64cf85979e1c89ee3f9f0f40"
   },
-  "signature": "/geq16mrNYPvIQU1Et5k83UdZTduqza4PYKtT+1G82dqEU6peuPOaBb/oOCk2juAhqfaMPhi6FuF6ujnXVc/dw==",
+  "signature": "Oc1OCT2Iu6+BrnmxPLkVYyFM9ubUvebRliik6dGUhL3TEsTfj+kauv2Y/1WrovPEL8RnCMM+e4ECf7KattOxgQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

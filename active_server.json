@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-11-29T05:34:28.039Z",
-  "expiresAt": "2026-12-29T05:34:28.039Z",
-  "nonce": "6505e5b514e55d0fce611be77bbf1ac3",
+  "wsUrl": "wss://motion-principle-bit-bundle.trycloudflare.com",
+  "httpUrl": "https://motion-principle-bit-bundle.trycloudflare.com",
+  "updatedAt": "2026-11-29T05:34:54.383Z",
+  "expiresAt": "2026-12-29T05:34:54.383Z",
+  "nonce": "52f86ccb3b51961bd928783760c53e75",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-11-29T05:34:28.039Z",
-    "expiresAt": "2026-12-29T05:34:28.039Z",
-    "nonce": "6505e5b514e55d0fce611be77bbf1ac3"
+    "wsUrl": "wss://motion-principle-bit-bundle.trycloudflare.com",
+    "httpUrl": "https://motion-principle-bit-bundle.trycloudflare.com",
+    "issuedAt": "2026-11-29T05:34:54.383Z",
+    "expiresAt": "2026-12-29T05:34:54.383Z",
+    "nonce": "52f86ccb3b51961bd928783760c53e75"
   },
-  "signature": "PUSlO3Fmz6pA4qQVrdKfN0qEqCpnuthVQIzL7LdTMHO5HsCxoaMvTzRTvtCsL/8ryQUbYbJ0SgGU2b22jg79+g==",
+  "signature": "HTDBRLTajjot33jfRimhE9vr4RvjPkAbdAuRedKzlOrLp5Umg2b9LcgNNQ3USc47kV2IPvimjKZuWfJTjOsNxQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

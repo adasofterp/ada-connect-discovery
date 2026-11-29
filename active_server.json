@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://settlement-halloween-federal-lucia.trycloudflare.com",
-  "httpUrl": "https://settlement-halloween-federal-lucia.trycloudflare.com",
-  "updatedAt": "2026-11-29T17:05:13.430Z",
-  "expiresAt": "2026-12-29T17:05:13.430Z",
-  "nonce": "064007abd301757193ea49d05da662fa",
+  "wsUrl": "wss://sandra-kidney-appendix-perform.trycloudflare.com",
+  "httpUrl": "https://sandra-kidney-appendix-perform.trycloudflare.com",
+  "updatedAt": "2026-11-29T17:15:37.523Z",
+  "expiresAt": "2026-12-29T17:15:37.523Z",
+  "nonce": "64ad0dc78c5612076d72b075d0fb6ad5",
   "payload": {
-    "wsUrl": "wss://settlement-halloween-federal-lucia.trycloudflare.com",
-    "httpUrl": "https://settlement-halloween-federal-lucia.trycloudflare.com",
-    "issuedAt": "2026-11-29T17:05:13.430Z",
-    "expiresAt": "2026-12-29T17:05:13.430Z",
-    "nonce": "064007abd301757193ea49d05da662fa"
+    "wsUrl": "wss://sandra-kidney-appendix-perform.trycloudflare.com",
+    "httpUrl": "https://sandra-kidney-appendix-perform.trycloudflare.com",
+    "issuedAt": "2026-11-29T17:15:37.523Z",
+    "expiresAt": "2026-12-29T17:15:37.523Z",
+    "nonce": "64ad0dc78c5612076d72b075d0fb6ad5"
   },
-  "signature": "uzjfCK1vzvBngI5/sSQ+Fum52fgl7S+P37a/vbRsekRuuZEjAhB6Uw18sgFUttfNmpZU9Rl3OhcIlRs4iv3Dgw==",
+  "signature": "rKcThfVgClaX2W5bNz6CguaPeFnw4PQe4/0hJawWrc0/JNQQ5mt3WQUh4+fBFqQh0qHnWyVtS70m4Q0IQTAZdA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

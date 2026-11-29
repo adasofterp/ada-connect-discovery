@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://franklin-harley-forget-rfc.trycloudflare.com",
-  "httpUrl": "https://franklin-harley-forget-rfc.trycloudflare.com",
-  "updatedAt": "2026-11-29T18:38:24.451Z",
-  "expiresAt": "2026-12-29T18:38:24.451Z",
-  "nonce": "c57f83be1e7002ee058001df0c40a43e",
+  "wsUrl": "wss://depends-native-auction-journal.trycloudflare.com",
+  "httpUrl": "https://depends-native-auction-journal.trycloudflare.com",
+  "updatedAt": "2026-11-29T19:15:45.426Z",
+  "expiresAt": "2026-12-29T19:15:45.426Z",
+  "nonce": "c6feae75502053045e4d8e6e725e3f2a",
   "payload": {
-    "wsUrl": "wss://franklin-harley-forget-rfc.trycloudflare.com",
-    "httpUrl": "https://franklin-harley-forget-rfc.trycloudflare.com",
-    "issuedAt": "2026-11-29T18:38:24.451Z",
-    "expiresAt": "2026-12-29T18:38:24.451Z",
-    "nonce": "c57f83be1e7002ee058001df0c40a43e"
+    "wsUrl": "wss://depends-native-auction-journal.trycloudflare.com",
+    "httpUrl": "https://depends-native-auction-journal.trycloudflare.com",
+    "issuedAt": "2026-11-29T19:15:45.426Z",
+    "expiresAt": "2026-12-29T19:15:45.426Z",
+    "nonce": "c6feae75502053045e4d8e6e725e3f2a"
   },
-  "signature": "U1tvF+B2FAz1DeSiYV6tali8CVOZaS3lBWRGo2jmN2rNiPTCeb1n7iBKpW+fLsY2kXFJfnM7D8rlHofqPa7RZw==",
+  "signature": "X5ZaNAQjvXjlaMYrWVtXbvHmCPGZygy4BtKbF5lyeq0G7AigGnf0C5yBgKkfJ46SrtR9Ks7iBIl9da4ynYBk+A==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

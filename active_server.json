@@ -1,17 +1,17 @@
 {
   "wsUrl": "wss://ratings-cohen-feet-hospitality.trycloudflare.com",
   "httpUrl": "https://ratings-cohen-feet-hospitality.trycloudflare.com",
-  "updatedAt": "2026-11-29T04:54:18.415Z",
-  "expiresAt": "2026-12-29T04:54:18.415Z",
-  "nonce": "7569ca2828f56270468399df4d677e58",
+  "updatedAt": "2026-11-29T05:17:39.657Z",
+  "expiresAt": "2026-12-29T05:17:39.657Z",
+  "nonce": "1ba006c1e10045c0f5700e2ff4b040ac",
   "payload": {
     "wsUrl": "wss://ratings-cohen-feet-hospitality.trycloudflare.com",
     "httpUrl": "https://ratings-cohen-feet-hospitality.trycloudflare.com",
-    "issuedAt": "2026-11-29T04:54:18.415Z",
-    "expiresAt": "2026-12-29T04:54:18.415Z",
-    "nonce": "7569ca2828f56270468399df4d677e58"
+    "issuedAt": "2026-11-29T05:17:39.657Z",
+    "expiresAt": "2026-12-29T05:17:39.657Z",
+    "nonce": "1ba006c1e10045c0f5700e2ff4b040ac"
   },
-  "signature": "Uelqt++p7EpHbqYhw5RxDhw5I7ms+cvKF+hqLg6Tzj/TE9Y5C/HxSXt2N41ChPb1BHT86Le5EkwnFbFTUZOaIQ==",
+  "signature": "TvjZNyBiwW4rJTynHDgzZI0rq1zfZF4dkNElBHip+y+HrYSvvpLJKX/YO+MmTHUQiuHePxp6h5NZ4L2lAlvK8w==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

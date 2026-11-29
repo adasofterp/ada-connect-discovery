@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://will-mode-mike-mutual.trycloudflare.com",
-  "httpUrl": "https://will-mode-mike-mutual.trycloudflare.com",
-  "updatedAt": "2026-11-29T01:17:39.662Z",
-  "expiresAt": "2026-12-29T01:17:39.662Z",
-  "nonce": "6a11458a586e2812babf16d25734d5f5",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-11-29T01:26:17.251Z",
+  "expiresAt": "2026-12-29T01:26:17.251Z",
+  "nonce": "70719e87852a625ef83b42fc99b7bf12",
   "payload": {
-    "wsUrl": "wss://will-mode-mike-mutual.trycloudflare.com",
-    "httpUrl": "https://will-mode-mike-mutual.trycloudflare.com",
-    "issuedAt": "2026-11-29T01:17:39.662Z",
-    "expiresAt": "2026-12-29T01:17:39.662Z",
-    "nonce": "6a11458a586e2812babf16d25734d5f5"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-11-29T01:26:17.251Z",
+    "expiresAt": "2026-12-29T01:26:17.251Z",
+    "nonce": "70719e87852a625ef83b42fc99b7bf12"
   },
-  "signature": "X/C+CkM2OJh6y/WwDwiY4kjMSAj6jihvP6GBgFdJVjWqw0n6DlS3jW36B5Ju6b/esrDQdjVlPBMZiATag4mM6w==",
+  "signature": "QsvtOsRkX9wTkO02utcSLV3mUuw3oMl7hs1HB99qS21DR1Qv+8i/uB4g7sd5oNTcQFg9pCbZ82ouDeuoUrlPRA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

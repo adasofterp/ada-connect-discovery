@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://activities-give-award-heaven.trycloudflare.com",
-  "httpUrl": "https://activities-give-award-heaven.trycloudflare.com",
-  "updatedAt": "2026-11-29T23:15:19.812Z",
-  "expiresAt": "2026-12-29T23:15:19.812Z",
-  "nonce": "cfbffd4dfd8908b375296d859a4890b0",
+  "wsUrl": "wss://membership-excellent-aka-feedback.trycloudflare.com",
+  "httpUrl": "https://membership-excellent-aka-feedback.trycloudflare.com",
+  "updatedAt": "2026-11-29T23:25:48.403Z",
+  "expiresAt": "2026-12-29T23:25:48.403Z",
+  "nonce": "95e9a49653c69a8a3c2cd6e9dcf73aa4",
   "payload": {
-    "wsUrl": "wss://activities-give-award-heaven.trycloudflare.com",
-    "httpUrl": "https://activities-give-award-heaven.trycloudflare.com",
-    "issuedAt": "2026-11-29T23:15:19.812Z",
-    "expiresAt": "2026-12-29T23:15:19.812Z",
-    "nonce": "cfbffd4dfd8908b375296d859a4890b0"
+    "wsUrl": "wss://membership-excellent-aka-feedback.trycloudflare.com",
+    "httpUrl": "https://membership-excellent-aka-feedback.trycloudflare.com",
+    "issuedAt": "2026-11-29T23:25:48.403Z",
+    "expiresAt": "2026-12-29T23:25:48.403Z",
+    "nonce": "95e9a49653c69a8a3c2cd6e9dcf73aa4"
   },
-  "signature": "mYmbXUH0WwDM5DWzsvAThkbfp+xSGIArWG7Urkq+aBwomgnPcCFS98vrTklBpHdNLGmGlZDhu9Zv7i6SCK1DEQ==",
+  "signature": "qdYt5MpDaRZOP4k31IR6adHTfIv9t3k9ubOTBEDXvzBIobUTmYWxT3EtC5I56Gx/fVIDh6aVXBGZjOgavXPHoA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

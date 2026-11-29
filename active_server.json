@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-11-29T02:25:12.729Z",
-  "expiresAt": "2026-12-29T02:25:12.729Z",
-  "nonce": "6fc9f06e1929709bee15200578d83a99",
+  "wsUrl": "wss://blocking-manchester-assignment-actors.trycloudflare.com",
+  "httpUrl": "https://blocking-manchester-assignment-actors.trycloudflare.com",
+  "updatedAt": "2026-11-29T02:25:39.235Z",
+  "expiresAt": "2026-12-29T02:25:39.235Z",
+  "nonce": "81d63749b465f997b0676d43ff613d79",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-11-29T02:25:12.729Z",
-    "expiresAt": "2026-12-29T02:25:12.729Z",
-    "nonce": "6fc9f06e1929709bee15200578d83a99"
+    "wsUrl": "wss://blocking-manchester-assignment-actors.trycloudflare.com",
+    "httpUrl": "https://blocking-manchester-assignment-actors.trycloudflare.com",
+    "issuedAt": "2026-11-29T02:25:39.235Z",
+    "expiresAt": "2026-12-29T02:25:39.235Z",
+    "nonce": "81d63749b465f997b0676d43ff613d79"
   },
-  "signature": "PoGcue8mtQu6LKviAjvg/fy5LZmrDlfB56l1EBBgjjUkGB/m7+qkWNjhOVSs4sJJW7uCFXaRhubZFDJBH0D5XA==",
+  "signature": "bXw9yFuXiuUGNMcfZzeFtlQCsZklejeETy7xdEA2XYY34+JJBD1oEbkNTanRfZwPHT79DVQ1MdWP1OUVwvX51g==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

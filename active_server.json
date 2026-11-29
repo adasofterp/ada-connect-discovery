@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-11-29T18:06:11.587Z",
-  "expiresAt": "2026-12-29T18:06:11.587Z",
-  "nonce": "86391fab0a6cebefe1d4e3bf906c6eed",
+  "wsUrl": "wss://clean-tapes-submitted-surplus.trycloudflare.com",
+  "httpUrl": "https://clean-tapes-submitted-surplus.trycloudflare.com",
+  "updatedAt": "2026-11-29T18:21:50.039Z",
+  "expiresAt": "2026-12-29T18:21:50.039Z",
+  "nonce": "5e16686685e3e288750ab8d3f451e91f",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-11-29T18:06:11.587Z",
-    "expiresAt": "2026-12-29T18:06:11.587Z",
-    "nonce": "86391fab0a6cebefe1d4e3bf906c6eed"
+    "wsUrl": "wss://clean-tapes-submitted-surplus.trycloudflare.com",
+    "httpUrl": "https://clean-tapes-submitted-surplus.trycloudflare.com",
+    "issuedAt": "2026-11-29T18:21:50.039Z",
+    "expiresAt": "2026-12-29T18:21:50.039Z",
+    "nonce": "5e16686685e3e288750ab8d3f451e91f"
   },
-  "signature": "5ydmyko/mCVFytnVwsoUDTMBjgtRXpKgNbrIvK+KJXdX7qsg/IA2dx7XVnpALblU/B0Tj4dE6/Lo4mbX8++dug==",
+  "signature": "bOnj04gMp2eQqsbKaRNrrX4xY6xiu94mitLg2HnVDeX5cFonKVACHXp8iUuEv8XRQovkBk7Hrb3/+gNjgYy7FA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

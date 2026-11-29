@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://railroad-instrumental-whose-time.trycloudflare.com",
-  "httpUrl": "https://railroad-instrumental-whose-time.trycloudflare.com",
-  "updatedAt": "2026-11-29T03:46:25.298Z",
-  "expiresAt": "2026-12-29T03:46:25.298Z",
-  "nonce": "01698f096a03430de2c37babc7d6d8f0",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-11-29T04:01:27.517Z",
+  "expiresAt": "2026-12-29T04:01:27.517Z",
+  "nonce": "c266321323fc0b85e92d38a164a4f1e8",
   "payload": {
-    "wsUrl": "wss://railroad-instrumental-whose-time.trycloudflare.com",
-    "httpUrl": "https://railroad-instrumental-whose-time.trycloudflare.com",
-    "issuedAt": "2026-11-29T03:46:25.298Z",
-    "expiresAt": "2026-12-29T03:46:25.298Z",
-    "nonce": "01698f096a03430de2c37babc7d6d8f0"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-11-29T04:01:27.517Z",
+    "expiresAt": "2026-12-29T04:01:27.517Z",
+    "nonce": "c266321323fc0b85e92d38a164a4f1e8"
   },
-  "signature": "QM2nTdhWOTQ2VeNv30c6ZPo6E0xNt9uuIMUt3G6l+jzalLwNcv/pQZ/vb01+lfLh6HIzLwTwBIc/ok4jcdVCCg==",
+  "signature": "5Z9yIgC8+IhnGlawcxEpCN/hRjz9+StzLQCI8UB8Qelm7VXf9NGB7xBfLOzVDG5OOiCFbWMwfeXsiGookBXDqQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

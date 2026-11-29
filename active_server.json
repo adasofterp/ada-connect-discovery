@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://device-repository-bloom-eight.trycloudflare.com",
-  "httpUrl": "https://device-repository-bloom-eight.trycloudflare.com",
-  "updatedAt": "2026-11-29T23:34:05.811Z",
-  "expiresAt": "2026-12-29T23:34:05.811Z",
-  "nonce": "28e6847c2c59e6cabbedeaa460f4cafb",
+  "wsUrl": "wss://supplement-upon-administrators-watching.trycloudflare.com",
+  "httpUrl": "https://supplement-upon-administrators-watching.trycloudflare.com",
+  "updatedAt": "2026-11-29T23:54:52.401Z",
+  "expiresAt": "2026-12-29T23:54:52.401Z",
+  "nonce": "2e72b62bfb06256914dcff331d940876",
   "payload": {
-    "wsUrl": "wss://device-repository-bloom-eight.trycloudflare.com",
-    "httpUrl": "https://device-repository-bloom-eight.trycloudflare.com",
-    "issuedAt": "2026-11-29T23:34:05.811Z",
-    "expiresAt": "2026-12-29T23:34:05.811Z",
-    "nonce": "28e6847c2c59e6cabbedeaa460f4cafb"
+    "wsUrl": "wss://supplement-upon-administrators-watching.trycloudflare.com",
+    "httpUrl": "https://supplement-upon-administrators-watching.trycloudflare.com",
+    "issuedAt": "2026-11-29T23:54:52.401Z",
+    "expiresAt": "2026-12-29T23:54:52.401Z",
+    "nonce": "2e72b62bfb06256914dcff331d940876"
   },
-  "signature": "IyxsaoGsh8Xkri9BbPItr248xrjJhXtL16tK+eRLcCNFmEEwmJi0fPqka5bvfLUGGwN6RPvtIsoEXHlxdcToUA==",
+  "signature": "Tc1dXcBEu0WspSv7LPPROwfmQYFuIbO9q3B6xclZqhWSobxAhnBPWGRCtaa+owlgvV53K4dubpNcw/sw7DLdpQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

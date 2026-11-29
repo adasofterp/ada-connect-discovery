@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-11-29T04:01:45.616Z",
-  "expiresAt": "2026-12-29T04:01:45.616Z",
-  "nonce": "b12ffcce8ec3a7880df11cd5193dcf1c",
+  "wsUrl": "wss://fever-touch-teachers-rings.trycloudflare.com",
+  "httpUrl": "https://fever-touch-teachers-rings.trycloudflare.com",
+  "updatedAt": "2026-11-29T04:01:54.029Z",
+  "expiresAt": "2026-12-29T04:01:54.029Z",
+  "nonce": "41913b72800cef6bb6c9cd7d46ba15c1",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-11-29T04:01:45.616Z",
-    "expiresAt": "2026-12-29T04:01:45.616Z",
-    "nonce": "b12ffcce8ec3a7880df11cd5193dcf1c"
+    "wsUrl": "wss://fever-touch-teachers-rings.trycloudflare.com",
+    "httpUrl": "https://fever-touch-teachers-rings.trycloudflare.com",
+    "issuedAt": "2026-11-29T04:01:54.029Z",
+    "expiresAt": "2026-12-29T04:01:54.029Z",
+    "nonce": "41913b72800cef6bb6c9cd7d46ba15c1"
   },
-  "signature": "H04/aQ9+URri0MFoVx5h2C+gEBnrAk1fTjUL2N+zSmmBa1aC16qdUSXrdQT/U24wTWepcH2VtPcU303tDaU0qQ==",
+  "signature": "lI0ZlS0AsxC/VaSYl3p6QP9HJkn1Nw8of1PweHmAjUHe+BncWhwHOlQTV7nffRQq65A0yJI5IadA7wNfD6Nsdw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://motion-principle-bit-bundle.trycloudflare.com",
-  "httpUrl": "https://motion-principle-bit-bundle.trycloudflare.com",
-  "updatedAt": "2026-11-29T05:34:54.383Z",
-  "expiresAt": "2026-12-29T05:34:54.383Z",
-  "nonce": "52f86ccb3b51961bd928783760c53e75",
+  "wsUrl": "wss://held-oclc-delhi-circle.trycloudflare.com",
+  "httpUrl": "https://held-oclc-delhi-circle.trycloudflare.com",
+  "updatedAt": "2026-11-29T06:04:24.577Z",
+  "expiresAt": "2026-12-29T06:04:24.577Z",
+  "nonce": "d247aaf86ebdc591cff7bd5a2f2a2efc",
   "payload": {
-    "wsUrl": "wss://motion-principle-bit-bundle.trycloudflare.com",
-    "httpUrl": "https://motion-principle-bit-bundle.trycloudflare.com",
-    "issuedAt": "2026-11-29T05:34:54.383Z",
-    "expiresAt": "2026-12-29T05:34:54.383Z",
-    "nonce": "52f86ccb3b51961bd928783760c53e75"
+    "wsUrl": "wss://held-oclc-delhi-circle.trycloudflare.com",
+    "httpUrl": "https://held-oclc-delhi-circle.trycloudflare.com",
+    "issuedAt": "2026-11-29T06:04:24.577Z",
+    "expiresAt": "2026-12-29T06:04:24.577Z",
+    "nonce": "d247aaf86ebdc591cff7bd5a2f2a2efc"
   },
-  "signature": "HTDBRLTajjot33jfRimhE9vr4RvjPkAbdAuRedKzlOrLp5Umg2b9LcgNNQ3USc47kV2IPvimjKZuWfJTjOsNxQ==",
+  "signature": "0bwT8mu1DurCHQxJpTn9TH1EZXIFwteRgcijVYLZLkbsDvJiwrjm5YWp0YUZKu+8P7elfhFCx6/Ktcj+Gu9chA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

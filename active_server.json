@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://burning-desire-minute-hopefully.trycloudflare.com",
-  "httpUrl": "https://burning-desire-minute-hopefully.trycloudflare.com",
-  "updatedAt": "2026-11-30T00:15:39.576Z",
-  "expiresAt": "2026-12-30T00:15:39.576Z",
-  "nonce": "572ee7dc3794abc4209c9dbff3d7b621",
+  "wsUrl": "wss://tide-generation-hall-webmaster.trycloudflare.com",
+  "httpUrl": "https://tide-generation-hall-webmaster.trycloudflare.com",
+  "updatedAt": "2026-11-30T00:26:00.354Z",
+  "expiresAt": "2026-12-30T00:26:00.354Z",
+  "nonce": "a1c5993c1e7cb5dbcb5db9553eac3c00",
   "payload": {
-    "wsUrl": "wss://burning-desire-minute-hopefully.trycloudflare.com",
-    "httpUrl": "https://burning-desire-minute-hopefully.trycloudflare.com",
-    "issuedAt": "2026-11-30T00:15:39.576Z",
-    "expiresAt": "2026-12-30T00:15:39.576Z",
-    "nonce": "572ee7dc3794abc4209c9dbff3d7b621"
+    "wsUrl": "wss://tide-generation-hall-webmaster.trycloudflare.com",
+    "httpUrl": "https://tide-generation-hall-webmaster.trycloudflare.com",
+    "issuedAt": "2026-11-30T00:26:00.354Z",
+    "expiresAt": "2026-12-30T00:26:00.354Z",
+    "nonce": "a1c5993c1e7cb5dbcb5db9553eac3c00"
   },
-  "signature": "0C1I/qLj+Pp+74UPVXpqiAjQ3LyA383NdElDNMUqufvBDpnYwnn44TqawWYTIP+3KCP+Xb9qzn3tAG32lEDlxA==",
+  "signature": "TvS/Tvz9Q9vlWExrt5EP7kMicoio3vjj1LnIkl5MCRTTYkwu9TS4d0cYzqG2wWHZyj9aQr9kTTugT6sQH2O9CA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

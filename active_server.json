@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://rain-consistency-lens-subaru.trycloudflare.com",
-  "httpUrl": "https://rain-consistency-lens-subaru.trycloudflare.com",
-  "updatedAt": "2026-11-30T14:45:56.492Z",
-  "expiresAt": "2026-12-30T14:45:56.492Z",
-  "nonce": "9b8b3801adbcf950ea6e8f4040c5ca72",
+  "wsUrl": "wss://paragraph-mods-accommodate-steel.trycloudflare.com",
+  "httpUrl": "https://paragraph-mods-accommodate-steel.trycloudflare.com",
+  "updatedAt": "2026-11-30T14:46:22.467Z",
+  "expiresAt": "2026-12-30T14:46:22.467Z",
+  "nonce": "e7fba4e2e454efd20a96683ba7d55ab4",
   "payload": {
-    "wsUrl": "wss://rain-consistency-lens-subaru.trycloudflare.com",
-    "httpUrl": "https://rain-consistency-lens-subaru.trycloudflare.com",
-    "issuedAt": "2026-11-30T14:45:56.492Z",
-    "expiresAt": "2026-12-30T14:45:56.492Z",
-    "nonce": "9b8b3801adbcf950ea6e8f4040c5ca72"
+    "wsUrl": "wss://paragraph-mods-accommodate-steel.trycloudflare.com",
+    "httpUrl": "https://paragraph-mods-accommodate-steel.trycloudflare.com",
+    "issuedAt": "2026-11-30T14:46:22.467Z",
+    "expiresAt": "2026-12-30T14:46:22.467Z",
+    "nonce": "e7fba4e2e454efd20a96683ba7d55ab4"
   },
-  "signature": "GrV6DFotREP8CjUZwC00nrY3zKDuItRHG98OebbabewSJ4MJ7mx/j5eRlphvqgr8rWC/jotpfESBQ3TTLsclbQ==",
+  "signature": "AirAVIU92aYHc0v+Gt2PTPfnmOjq+q9My7XqqB7ahb+vvKiJLpzZrMNVqe2nTt9b8ry0UzmmTv6sIpY+ei1smg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

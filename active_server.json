@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-11-30T14:19:31.760Z",
-  "expiresAt": "2026-12-30T14:19:31.760Z",
-  "nonce": "8439a8c1006874f841aab87117a3e3f1",
+  "wsUrl": "wss://authentication-ste-ronald-collection.trycloudflare.com",
+  "httpUrl": "https://authentication-ste-ronald-collection.trycloudflare.com",
+  "updatedAt": "2026-11-30T14:19:40.270Z",
+  "expiresAt": "2026-12-30T14:19:40.270Z",
+  "nonce": "5b04d547f574914d007e8315d9be11cf",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-11-30T14:19:31.760Z",
-    "expiresAt": "2026-12-30T14:19:31.760Z",
-    "nonce": "8439a8c1006874f841aab87117a3e3f1"
+    "wsUrl": "wss://authentication-ste-ronald-collection.trycloudflare.com",
+    "httpUrl": "https://authentication-ste-ronald-collection.trycloudflare.com",
+    "issuedAt": "2026-11-30T14:19:40.270Z",
+    "expiresAt": "2026-12-30T14:19:40.270Z",
+    "nonce": "5b04d547f574914d007e8315d9be11cf"
   },
-  "signature": "Q2PkvuUMQC6EbJJq0JpZ7vcZI12zBVxkx1o440vuVrGdPDqZQtpBndHK9c337d42TyXDKnWU4YOKIICdFkFBzQ==",
+  "signature": "u9hlBcjfdzyYTRyF2kERP8zBHyTFwNiF4fMJjypPALHrRLKAhZF90xN0V34UTiLWqkoEvLU0nDPI6Pu7YW24jg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

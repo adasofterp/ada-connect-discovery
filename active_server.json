@@ -1,17 +1,17 @@
 {
   "wsUrl": "wss://moss-dont-makers-viewed.trycloudflare.com",
   "httpUrl": "https://moss-dont-makers-viewed.trycloudflare.com",
-  "updatedAt": "2026-11-30T08:48:46.148Z",
-  "expiresAt": "2026-12-30T08:48:46.148Z",
-  "nonce": "04af03cc5be0aff14efbda336c4cf656",
+  "updatedAt": "2026-11-30T09:28:07.597Z",
+  "expiresAt": "2026-12-30T09:28:07.597Z",
+  "nonce": "3643a772b3747a2ce6186163c41f349e",
   "payload": {
     "wsUrl": "wss://moss-dont-makers-viewed.trycloudflare.com",
     "httpUrl": "https://moss-dont-makers-viewed.trycloudflare.com",
-    "issuedAt": "2026-11-30T08:48:46.148Z",
-    "expiresAt": "2026-12-30T08:48:46.148Z",
-    "nonce": "04af03cc5be0aff14efbda336c4cf656"
+    "issuedAt": "2026-11-30T09:28:07.597Z",
+    "expiresAt": "2026-12-30T09:28:07.597Z",
+    "nonce": "3643a772b3747a2ce6186163c41f349e"
   },
-  "signature": "E5voA7+Bf4PVSOpb/XlD16e95EKE2nC8s6tEHkQ+uI1LHjLmh7kaqSIHpUj7c21zBJqV5HyC93SBVNBu4/xXBg==",
+  "signature": "g/HciNY9DxM+ppV+UdG72ZnMhAMN77cgUlLTOrEoyJyZZBkJPLcCeeA0RqSP0EdzTel64bmLaxV895GE/AGOoA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

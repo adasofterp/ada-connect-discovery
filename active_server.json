@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://marker-ranking-britannica-christina.trycloudflare.com",
-  "httpUrl": "https://marker-ranking-britannica-christina.trycloudflare.com",
-  "updatedAt": "2026-11-30T04:44:18.029Z",
-  "expiresAt": "2026-12-30T04:44:18.029Z",
-  "nonce": "b2596b13bb8099bbb50629424a920e59",
+  "wsUrl": "wss://being-reservation-managers-attitude.trycloudflare.com",
+  "httpUrl": "https://being-reservation-managers-attitude.trycloudflare.com",
+  "updatedAt": "2026-11-30T04:54:43.420Z",
+  "expiresAt": "2026-12-30T04:54:43.420Z",
+  "nonce": "3ca3a6937605eac534dc84be5e7d9b0c",
   "payload": {
-    "wsUrl": "wss://marker-ranking-britannica-christina.trycloudflare.com",
-    "httpUrl": "https://marker-ranking-britannica-christina.trycloudflare.com",
-    "issuedAt": "2026-11-30T04:44:18.029Z",
-    "expiresAt": "2026-12-30T04:44:18.029Z",
-    "nonce": "b2596b13bb8099bbb50629424a920e59"
+    "wsUrl": "wss://being-reservation-managers-attitude.trycloudflare.com",
+    "httpUrl": "https://being-reservation-managers-attitude.trycloudflare.com",
+    "issuedAt": "2026-11-30T04:54:43.420Z",
+    "expiresAt": "2026-12-30T04:54:43.420Z",
+    "nonce": "3ca3a6937605eac534dc84be5e7d9b0c"
   },
-  "signature": "7L+hp1sb0uWn3Xw5gOvF9lUh3/W/YstEBQdCncMvd1ipb99t7wB0dKgW0A6BcRrH2Dh8JZ5yG66FAaIoWIQ6sw==",
+  "signature": "/EOQt2Jj2Vu92i7xXp5FvWfhsYpSxg4QVhq+Vj1cssgu5L/97mZz9pMdPXNQi6/ovgYVuTRp4/vVRJaLLxeZUQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

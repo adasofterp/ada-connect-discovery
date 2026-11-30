@@ -1,17 +1,17 @@
 {
   "wsUrl": "wss://lib-displaying-homework-baby.trycloudflare.com",
   "httpUrl": "https://lib-displaying-homework-baby.trycloudflare.com",
-  "updatedAt": "2026-11-30T10:49:53.328Z",
-  "expiresAt": "2026-12-30T10:49:53.328Z",
-  "nonce": "a1a6af78bb5d39965274bb5e0e9bc223",
+  "updatedAt": "2026-11-30T13:28:07.609Z",
+  "expiresAt": "2026-12-30T13:28:07.609Z",
+  "nonce": "5d62e20abd0f13118c1ae9e139c967e0",
   "payload": {
     "wsUrl": "wss://lib-displaying-homework-baby.trycloudflare.com",
     "httpUrl": "https://lib-displaying-homework-baby.trycloudflare.com",
-    "issuedAt": "2026-11-30T10:49:53.328Z",
-    "expiresAt": "2026-12-30T10:49:53.328Z",
-    "nonce": "a1a6af78bb5d39965274bb5e0e9bc223"
+    "issuedAt": "2026-11-30T13:28:07.609Z",
+    "expiresAt": "2026-12-30T13:28:07.609Z",
+    "nonce": "5d62e20abd0f13118c1ae9e139c967e0"
   },
-  "signature": "3SNnTWVrzxRf6scTK3vYA3m/CW5RTE0WtgYwIp5lvCmjNYk2qOP6IFyxS90Tyb2CKv6589SMNZIu+lvubAl53g==",
+  "signature": "F9iOcUJmpEuiQPKvGTRCpbny4jVrPjhhV5bBB+nSLXeNq90oXQ/DJFcjsolCPGvm1Rg7hwunVevUPXIfgxek7A==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

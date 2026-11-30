@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://pat-ten-packard-senators.trycloudflare.com",
-  "httpUrl": "https://pat-ten-packard-senators.trycloudflare.com",
-  "updatedAt": "2026-11-30T00:45:28.040Z",
-  "expiresAt": "2026-12-30T00:45:28.040Z",
-  "nonce": "38a573f73be62d9fcae31269dd221692",
+  "wsUrl": "wss://rating-trader-irc-nutten.trycloudflare.com",
+  "httpUrl": "https://rating-trader-irc-nutten.trycloudflare.com",
+  "updatedAt": "2026-11-30T01:06:26.855Z",
+  "expiresAt": "2026-12-30T01:06:26.855Z",
+  "nonce": "6ca1767465b0fe6d799f2d8824a1512a",
   "payload": {
-    "wsUrl": "wss://pat-ten-packard-senators.trycloudflare.com",
-    "httpUrl": "https://pat-ten-packard-senators.trycloudflare.com",
-    "issuedAt": "2026-11-30T00:45:28.040Z",
-    "expiresAt": "2026-12-30T00:45:28.040Z",
-    "nonce": "38a573f73be62d9fcae31269dd221692"
+    "wsUrl": "wss://rating-trader-irc-nutten.trycloudflare.com",
+    "httpUrl": "https://rating-trader-irc-nutten.trycloudflare.com",
+    "issuedAt": "2026-11-30T01:06:26.855Z",
+    "expiresAt": "2026-12-30T01:06:26.855Z",
+    "nonce": "6ca1767465b0fe6d799f2d8824a1512a"
   },
-  "signature": "0Tox8wV2rIBlq+t7xt7DEln6zQvUznVzR7oZUSNuE/zCZPvcszwk77s3+I7QW1BAzSdyOYPTcyCSDQcYBj/XOw==",
+  "signature": "p8R8oOl4zs8xIrcJ7m3b2RsEo9aUPDs9TxVE/OWADhVzLT8my2JeMmMXYAh/+opSJz/+drtbnWQCDiMynUni6Q==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

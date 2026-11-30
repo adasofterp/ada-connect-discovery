@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-11-30T02:35:42.746Z",
-  "expiresAt": "2026-12-30T02:35:42.746Z",
-  "nonce": "82f3153d52f633c256e73fd31af496a1",
+  "wsUrl": "wss://elevation-profits-color-rainbow.trycloudflare.com",
+  "httpUrl": "https://elevation-profits-color-rainbow.trycloudflare.com",
+  "updatedAt": "2026-11-30T02:35:51.449Z",
+  "expiresAt": "2026-12-30T02:35:51.449Z",
+  "nonce": "873dec1ccf1a257aedf662b086e497ec",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-11-30T02:35:42.746Z",
-    "expiresAt": "2026-12-30T02:35:42.746Z",
-    "nonce": "82f3153d52f633c256e73fd31af496a1"
+    "wsUrl": "wss://elevation-profits-color-rainbow.trycloudflare.com",
+    "httpUrl": "https://elevation-profits-color-rainbow.trycloudflare.com",
+    "issuedAt": "2026-11-30T02:35:51.449Z",
+    "expiresAt": "2026-12-30T02:35:51.449Z",
+    "nonce": "873dec1ccf1a257aedf662b086e497ec"
   },
-  "signature": "0lQevrBWBZtI/uuBZQw4m+JqGOrpIoxK6AoyjiOOEAXWhrKg3V1GJOoC2N2vboEdB3rAWZ87BQHKVlkYz9KOQQ==",
+  "signature": "m36UvJVb9fJNP8wCG4w/UxvczGfzZHZKO2crSeuWWZS2w2mkiVOE4Myn8Vf/u5QxrC9NOkDXam63F3tc4WmZMA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

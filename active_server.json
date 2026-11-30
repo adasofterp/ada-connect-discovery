@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://col-spring-aurora-repairs.trycloudflare.com",
-  "httpUrl": "https://col-spring-aurora-repairs.trycloudflare.com",
-  "updatedAt": "2026-11-30T04:24:58.008Z",
-  "expiresAt": "2026-12-30T04:24:58.008Z",
-  "nonce": "277bf944b9e4cf4804e54419c9c0b602",
+  "wsUrl": "wss://flyer-salaries-lat-overall.trycloudflare.com",
+  "httpUrl": "https://flyer-salaries-lat-overall.trycloudflare.com",
+  "updatedAt": "2026-11-30T04:35:25.536Z",
+  "expiresAt": "2026-12-30T04:35:25.536Z",
+  "nonce": "28d99b0d8996857bd59556fd634584dd",
   "payload": {
-    "wsUrl": "wss://col-spring-aurora-repairs.trycloudflare.com",
-    "httpUrl": "https://col-spring-aurora-repairs.trycloudflare.com",
-    "issuedAt": "2026-11-30T04:24:58.008Z",
-    "expiresAt": "2026-12-30T04:24:58.008Z",
-    "nonce": "277bf944b9e4cf4804e54419c9c0b602"
+    "wsUrl": "wss://flyer-salaries-lat-overall.trycloudflare.com",
+    "httpUrl": "https://flyer-salaries-lat-overall.trycloudflare.com",
+    "issuedAt": "2026-11-30T04:35:25.536Z",
+    "expiresAt": "2026-12-30T04:35:25.536Z",
+    "nonce": "28d99b0d8996857bd59556fd634584dd"
   },
-  "signature": "4Y+2TLdyl5bN+nHEibAIY+5L5vsDSBGWiUXA4UDi/We3ETkMbpt/vCVC9MCcTccx+7snwdy/a+eKhxsl4OqgDQ==",
+  "signature": "oEVvZ/Ph2z48ShjpZO9q1Wz8n3/MIqrYOMCxzSm5YPJSYVAe1W4/iZVGVI68EFXgw8t6ak3lEWNnPiMqEqgtLg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

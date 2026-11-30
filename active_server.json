@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://lists-talked-messages-bottom.trycloudflare.com",
-  "httpUrl": "https://lists-talked-messages-bottom.trycloudflare.com",
-  "updatedAt": "2026-11-30T23:20:43.860Z",
-  "expiresAt": "2026-12-30T23:20:43.860Z",
-  "nonce": "fd39c03d4a8d4915ab890815b3eef04e",
+  "wsUrl": "wss://districts-regime-fame-exhibit.trycloudflare.com",
+  "httpUrl": "https://districts-regime-fame-exhibit.trycloudflare.com",
+  "updatedAt": "2026-11-30T23:29:45.667Z",
+  "expiresAt": "2026-12-30T23:29:45.667Z",
+  "nonce": "d2ff257fbc704d2d54a0d43c542b27e8",
   "payload": {
-    "wsUrl": "wss://lists-talked-messages-bottom.trycloudflare.com",
-    "httpUrl": "https://lists-talked-messages-bottom.trycloudflare.com",
-    "issuedAt": "2026-11-30T23:20:43.860Z",
-    "expiresAt": "2026-12-30T23:20:43.860Z",
-    "nonce": "fd39c03d4a8d4915ab890815b3eef04e"
+    "wsUrl": "wss://districts-regime-fame-exhibit.trycloudflare.com",
+    "httpUrl": "https://districts-regime-fame-exhibit.trycloudflare.com",
+    "issuedAt": "2026-11-30T23:29:45.667Z",
+    "expiresAt": "2026-12-30T23:29:45.667Z",
+    "nonce": "d2ff257fbc704d2d54a0d43c542b27e8"
   },
-  "signature": "61BfkqnMEciXcNjVTsoTTc30GxYg1bBFkRzyVSFLXu5PNU3Pmo6QL5vo9V3dRlrK+nD+nTKvuk1qKxmaNJsT8A==",
+  "signature": "XOZ4BkMt9r/ikfuylhsRNnbw5RwiLfY4vXARJROwU2Wtyc9H1bLGTrxD3J4YPcYrGZ9KaK38n5kaNaSLlVjLCg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://preference-transition-himself-canberra.trycloudflare.com",
-  "httpUrl": "https://preference-transition-himself-canberra.trycloudflare.com",
-  "updatedAt": "2026-11-30T21:38:08.168Z",
-  "expiresAt": "2026-12-30T21:38:08.168Z",
-  "nonce": "c4a4ec96a37985dbc1117a92db9aa05e",
+  "wsUrl": "wss://removable-compiler-physicians-forever.trycloudflare.com",
+  "httpUrl": "https://removable-compiler-physicians-forever.trycloudflare.com",
+  "updatedAt": "2026-11-30T21:48:30.507Z",
+  "expiresAt": "2026-12-30T21:48:30.507Z",
+  "nonce": "aac513c6335313da0518db71219a0730",
   "payload": {
-    "wsUrl": "wss://preference-transition-himself-canberra.trycloudflare.com",
-    "httpUrl": "https://preference-transition-himself-canberra.trycloudflare.com",
-    "issuedAt": "2026-11-30T21:38:08.168Z",
-    "expiresAt": "2026-12-30T21:38:08.168Z",
-    "nonce": "c4a4ec96a37985dbc1117a92db9aa05e"
+    "wsUrl": "wss://removable-compiler-physicians-forever.trycloudflare.com",
+    "httpUrl": "https://removable-compiler-physicians-forever.trycloudflare.com",
+    "issuedAt": "2026-11-30T21:48:30.507Z",
+    "expiresAt": "2026-12-30T21:48:30.507Z",
+    "nonce": "aac513c6335313da0518db71219a0730"
   },
-  "signature": "ul9C3kT/SC51i7OBnDR2doPgD6/ev8+fcUWNCqlH4Hkd42Y3Ictu77WUPsftEgX/0bWEr1vBphraqCHUfwzOeQ==",
+  "signature": "tYiMAIbWhRaji/ZfMBOgj/027/yxqvgC98XHyX4mzqegehSPVJy6uFi5A+pKI9oGjGnnL8lAjTE09mAQuWUiaQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

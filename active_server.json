@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://paragraph-mods-accommodate-steel.trycloudflare.com",
-  "httpUrl": "https://paragraph-mods-accommodate-steel.trycloudflare.com",
-  "updatedAt": "2026-11-30T14:46:22.467Z",
-  "expiresAt": "2026-12-30T14:46:22.467Z",
-  "nonce": "e7fba4e2e454efd20a96683ba7d55ab4",
+  "wsUrl": "wss://jeffrey-apparatus-marker-turns.trycloudflare.com",
+  "httpUrl": "https://jeffrey-apparatus-marker-turns.trycloudflare.com",
+  "updatedAt": "2026-11-30T19:23:56.429Z",
+  "expiresAt": "2026-12-30T19:23:56.429Z",
+  "nonce": "a4d0a7144544ac49daeb94d8c6c1838e",
   "payload": {
-    "wsUrl": "wss://paragraph-mods-accommodate-steel.trycloudflare.com",
-    "httpUrl": "https://paragraph-mods-accommodate-steel.trycloudflare.com",
-    "issuedAt": "2026-11-30T14:46:22.467Z",
-    "expiresAt": "2026-12-30T14:46:22.467Z",
-    "nonce": "e7fba4e2e454efd20a96683ba7d55ab4"
+    "wsUrl": "wss://jeffrey-apparatus-marker-turns.trycloudflare.com",
+    "httpUrl": "https://jeffrey-apparatus-marker-turns.trycloudflare.com",
+    "issuedAt": "2026-11-30T19:23:56.429Z",
+    "expiresAt": "2026-12-30T19:23:56.429Z",
+    "nonce": "a4d0a7144544ac49daeb94d8c6c1838e"
   },
-  "signature": "AirAVIU92aYHc0v+Gt2PTPfnmOjq+q9My7XqqB7ahb+vvKiJLpzZrMNVqe2nTt9b8ry0UzmmTv6sIpY+ei1smg==",
+  "signature": "lgEhOR/EiiZrx2+yIiqECVFhr7Ec/VLbmXI/vTCxU/zSZk4yz1nuqTGSyvxdoMPJEWZi39eZwXnJD5GlEZOxMg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

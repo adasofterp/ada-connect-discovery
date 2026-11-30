@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://spanking-thorough-asin-palace.trycloudflare.com",
-  "httpUrl": "https://spanking-thorough-asin-palace.trycloudflare.com",
-  "updatedAt": "2026-11-30T06:36:45.061Z",
-  "expiresAt": "2026-12-30T06:36:45.061Z",
-  "nonce": "d787b4aeb011613bcef41c820be1bca7",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-11-30T06:55:02.528Z",
+  "expiresAt": "2026-12-30T06:55:02.528Z",
+  "nonce": "c84236cc8dadc2d254c621c488aeca48",
   "payload": {
-    "wsUrl": "wss://spanking-thorough-asin-palace.trycloudflare.com",
-    "httpUrl": "https://spanking-thorough-asin-palace.trycloudflare.com",
-    "issuedAt": "2026-11-30T06:36:45.061Z",
-    "expiresAt": "2026-12-30T06:36:45.061Z",
-    "nonce": "d787b4aeb011613bcef41c820be1bca7"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-11-30T06:55:02.528Z",
+    "expiresAt": "2026-12-30T06:55:02.528Z",
+    "nonce": "c84236cc8dadc2d254c621c488aeca48"
   },
-  "signature": "Gi6XyFIp4qKmIXCp+DkiNeJ8wJgNvEbyKtOE2eaEireLP1ahzHsxyfNc5Km6NzPF3eNHQQDsG7HFpxrRk7Ii7Q==",
+  "signature": "DuPfqaVHd7FKYZPbjKGdS1Ue2FhfAkZaMmio74yqHRsEzu9i0h3iG7zqbwQPsJFpJqbgLPknqAbPZzClp90rpA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-11-30T14:45:48.318Z",
-  "expiresAt": "2026-12-30T14:45:48.318Z",
-  "nonce": "c5d08d98142ab8f69111074803a1d668",
+  "wsUrl": "wss://rain-consistency-lens-subaru.trycloudflare.com",
+  "httpUrl": "https://rain-consistency-lens-subaru.trycloudflare.com",
+  "updatedAt": "2026-11-30T14:45:56.492Z",
+  "expiresAt": "2026-12-30T14:45:56.492Z",
+  "nonce": "9b8b3801adbcf950ea6e8f4040c5ca72",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-11-30T14:45:48.318Z",
-    "expiresAt": "2026-12-30T14:45:48.318Z",
-    "nonce": "c5d08d98142ab8f69111074803a1d668"
+    "wsUrl": "wss://rain-consistency-lens-subaru.trycloudflare.com",
+    "httpUrl": "https://rain-consistency-lens-subaru.trycloudflare.com",
+    "issuedAt": "2026-11-30T14:45:56.492Z",
+    "expiresAt": "2026-12-30T14:45:56.492Z",
+    "nonce": "9b8b3801adbcf950ea6e8f4040c5ca72"
   },
-  "signature": "8Q6xOcJm7aujfK1gdcXwBsWvBk9Mx1vofsEgU0h1vicfDX8k1mMbZjWDUdvJ9113mp+L1jcy3SA30rB5U7EgJw==",
+  "signature": "GrV6DFotREP8CjUZwC00nrY3zKDuItRHG98OebbabewSJ4MJ7mx/j5eRlphvqgr8rWC/jotpfESBQ3TTLsclbQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

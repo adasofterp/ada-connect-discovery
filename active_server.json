@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://advocate-animated-notifications-metals.trycloudflare.com",
-  "httpUrl": "https://advocate-animated-notifications-metals.trycloudflare.com",
-  "updatedAt": "2026-11-30T05:40:14.761Z",
-  "expiresAt": "2026-12-30T05:40:14.761Z",
-  "nonce": "937178354645c1988b68539b4ede64b1",
+  "wsUrl": "wss://shake-directories-limit-agencies.trycloudflare.com",
+  "httpUrl": "https://shake-directories-limit-agencies.trycloudflare.com",
+  "updatedAt": "2026-11-30T06:15:14.708Z",
+  "expiresAt": "2026-12-30T06:15:14.708Z",
+  "nonce": "143437b4aef0aef2c89fbcac45461a5a",
   "payload": {
-    "wsUrl": "wss://advocate-animated-notifications-metals.trycloudflare.com",
-    "httpUrl": "https://advocate-animated-notifications-metals.trycloudflare.com",
-    "issuedAt": "2026-11-30T05:40:14.761Z",
-    "expiresAt": "2026-12-30T05:40:14.761Z",
-    "nonce": "937178354645c1988b68539b4ede64b1"
+    "wsUrl": "wss://shake-directories-limit-agencies.trycloudflare.com",
+    "httpUrl": "https://shake-directories-limit-agencies.trycloudflare.com",
+    "issuedAt": "2026-11-30T06:15:14.708Z",
+    "expiresAt": "2026-12-30T06:15:14.708Z",
+    "nonce": "143437b4aef0aef2c89fbcac45461a5a"
   },
-  "signature": "2yRLqvqNQ8e+mX5WcFNM28C9+fn9b5EnTWq94J7X2GPLc8Z/IjuEVS/zS8JJHGrrK0MNXGKeXtXgkYH85ENkDA==",
+  "signature": "6XZmgEhG1sOg6FKmybfatO1CTG09AAapBXtssl0jRpUoY+0Wj0bi+R6/JlyWI+87tAy0IvyzkGG7tigd5j707A==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

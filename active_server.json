@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://reporters-houses-kilometers-fisheries.trycloudflare.com",
-  "httpUrl": "https://reporters-houses-kilometers-fisheries.trycloudflare.com",
-  "updatedAt": "2026-11-30T00:35:03.922Z",
-  "expiresAt": "2026-12-30T00:35:03.923Z",
-  "nonce": "ae52aa4a2aae3d36222bb05d437efaaa",
+  "wsUrl": "wss://pat-ten-packard-senators.trycloudflare.com",
+  "httpUrl": "https://pat-ten-packard-senators.trycloudflare.com",
+  "updatedAt": "2026-11-30T00:45:28.040Z",
+  "expiresAt": "2026-12-30T00:45:28.040Z",
+  "nonce": "38a573f73be62d9fcae31269dd221692",
   "payload": {
-    "wsUrl": "wss://reporters-houses-kilometers-fisheries.trycloudflare.com",
-    "httpUrl": "https://reporters-houses-kilometers-fisheries.trycloudflare.com",
-    "issuedAt": "2026-11-30T00:35:03.922Z",
-    "expiresAt": "2026-12-30T00:35:03.923Z",
-    "nonce": "ae52aa4a2aae3d36222bb05d437efaaa"
+    "wsUrl": "wss://pat-ten-packard-senators.trycloudflare.com",
+    "httpUrl": "https://pat-ten-packard-senators.trycloudflare.com",
+    "issuedAt": "2026-11-30T00:45:28.040Z",
+    "expiresAt": "2026-12-30T00:45:28.040Z",
+    "nonce": "38a573f73be62d9fcae31269dd221692"
   },
-  "signature": "GVKDRw5XRnpP7BamutT6nV13vZZ+3itkALiDBtsBeKVrfsOSANXShxIrMjFQ1nAfcKznhMztY30Eetv/u3qLRQ==",
+  "signature": "0Tox8wV2rIBlq+t7xt7DEln6zQvUznVzR7oZUSNuE/zCZPvcszwk77s3+I7QW1BAzSdyOYPTcyCSDQcYBj/XOw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

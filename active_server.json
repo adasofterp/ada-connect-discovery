@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://gaps-classifieds-slide-offshore.trycloudflare.com",
-  "httpUrl": "https://gaps-classifieds-slide-offshore.trycloudflare.com",
-  "updatedAt": "2026-11-30T22:09:17.207Z",
-  "expiresAt": "2026-12-30T22:09:17.207Z",
-  "nonce": "fff6ad534b55a642e266b7997cf4c315",
+  "wsUrl": "wss://cuisine-cad-oliver-flour.trycloudflare.com",
+  "httpUrl": "https://cuisine-cad-oliver-flour.trycloudflare.com",
+  "updatedAt": "2026-11-30T22:19:42.034Z",
+  "expiresAt": "2026-12-30T22:19:42.034Z",
+  "nonce": "dcb3e5f853d0fc3fcee17130eb9b9f16",
   "payload": {
-    "wsUrl": "wss://gaps-classifieds-slide-offshore.trycloudflare.com",
-    "httpUrl": "https://gaps-classifieds-slide-offshore.trycloudflare.com",
-    "issuedAt": "2026-11-30T22:09:17.207Z",
-    "expiresAt": "2026-12-30T22:09:17.207Z",
-    "nonce": "fff6ad534b55a642e266b7997cf4c315"
+    "wsUrl": "wss://cuisine-cad-oliver-flour.trycloudflare.com",
+    "httpUrl": "https://cuisine-cad-oliver-flour.trycloudflare.com",
+    "issuedAt": "2026-11-30T22:19:42.034Z",
+    "expiresAt": "2026-12-30T22:19:42.034Z",
+    "nonce": "dcb3e5f853d0fc3fcee17130eb9b9f16"
   },
-  "signature": "Ovm9qS6JIeiu2XCU7ZOVof1Npd/Y2ghWiUnxyyspmgkc0PLjm+TM5jLgt8BFynhIYs34lx0Ey9mtPFgOvUl7iw==",
+  "signature": "KZQeUc+9PUclkSAzD7HXmqoJFt3iK2s7RcZiKrLNgjESijOOWWQr72QBZZHeRsWAJquMmhh39WJBUMonx/oE5A==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

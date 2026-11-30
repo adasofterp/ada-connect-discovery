@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://sewing-tall-rescue-semi.trycloudflare.com",
-  "httpUrl": "https://sewing-tall-rescue-semi.trycloudflare.com",
-  "updatedAt": "2026-11-30T22:59:53.036Z",
-  "expiresAt": "2026-12-30T22:59:53.036Z",
-  "nonce": "042af38c328856c15184eafd6ceb1293",
+  "wsUrl": "wss://revelation-jews-habits-thought.trycloudflare.com",
+  "httpUrl": "https://revelation-jews-habits-thought.trycloudflare.com",
+  "updatedAt": "2026-11-30T23:10:19.211Z",
+  "expiresAt": "2026-12-30T23:10:19.211Z",
+  "nonce": "8bee2d7163ebe1a6821d2c9526b2dab0",
   "payload": {
-    "wsUrl": "wss://sewing-tall-rescue-semi.trycloudflare.com",
-    "httpUrl": "https://sewing-tall-rescue-semi.trycloudflare.com",
-    "issuedAt": "2026-11-30T22:59:53.036Z",
-    "expiresAt": "2026-12-30T22:59:53.036Z",
-    "nonce": "042af38c328856c15184eafd6ceb1293"
+    "wsUrl": "wss://revelation-jews-habits-thought.trycloudflare.com",
+    "httpUrl": "https://revelation-jews-habits-thought.trycloudflare.com",
+    "issuedAt": "2026-11-30T23:10:19.211Z",
+    "expiresAt": "2026-12-30T23:10:19.211Z",
+    "nonce": "8bee2d7163ebe1a6821d2c9526b2dab0"
   },
-  "signature": "fmGCgJa4pQndbM6+Ok6cr83a6mI18tZBJYkEIUGZBMGgfYPE5QIWxMv9N+D+5wWapnLANyMe9rO/6x/v5CojZA==",
+  "signature": "9EYL4QiGb0jXWvd303QTXFHw3NyEQvccK+zwAMgkNlK2ka3rS9JuBDobBYZklTXCowaqFSVTBp+Fkzl49kDszg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

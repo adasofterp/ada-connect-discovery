@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://shake-directories-limit-agencies.trycloudflare.com",
-  "httpUrl": "https://shake-directories-limit-agencies.trycloudflare.com",
-  "updatedAt": "2026-11-30T06:15:14.708Z",
-  "expiresAt": "2026-12-30T06:15:14.708Z",
-  "nonce": "143437b4aef0aef2c89fbcac45461a5a",
+  "wsUrl": "wss://trans-soundtrack-implications-karen.trycloudflare.com",
+  "httpUrl": "https://trans-soundtrack-implications-karen.trycloudflare.com",
+  "updatedAt": "2026-11-30T06:28:29.165Z",
+  "expiresAt": "2026-12-30T06:28:29.165Z",
+  "nonce": "f66b6cda19fc9096841b3d053bc17e8f",
   "payload": {
-    "wsUrl": "wss://shake-directories-limit-agencies.trycloudflare.com",
-    "httpUrl": "https://shake-directories-limit-agencies.trycloudflare.com",
-    "issuedAt": "2026-11-30T06:15:14.708Z",
-    "expiresAt": "2026-12-30T06:15:14.708Z",
-    "nonce": "143437b4aef0aef2c89fbcac45461a5a"
+    "wsUrl": "wss://trans-soundtrack-implications-karen.trycloudflare.com",
+    "httpUrl": "https://trans-soundtrack-implications-karen.trycloudflare.com",
+    "issuedAt": "2026-11-30T06:28:29.165Z",
+    "expiresAt": "2026-12-30T06:28:29.165Z",
+    "nonce": "f66b6cda19fc9096841b3d053bc17e8f"
   },
-  "signature": "6XZmgEhG1sOg6FKmybfatO1CTG09AAapBXtssl0jRpUoY+0Wj0bi+R6/JlyWI+87tAy0IvyzkGG7tigd5j707A==",
+  "signature": "NrJhgiLr6fFlJN9jigBhzDA9LbiIrCIf4EyPI10wL0eeZsgZN9mE4l0YHu3/w8DZ0+IaE/C37owXoIHuGq2KtQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

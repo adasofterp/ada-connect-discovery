@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://lib-displaying-homework-baby.trycloudflare.com",
-  "httpUrl": "https://lib-displaying-homework-baby.trycloudflare.com",
-  "updatedAt": "2026-11-30T13:28:07.609Z",
-  "expiresAt": "2026-12-30T13:28:07.609Z",
-  "nonce": "5d62e20abd0f13118c1ae9e139c967e0",
+  "wsUrl": "wss://edition-instructional-prostores-penetration.trycloudflare.com",
+  "httpUrl": "https://edition-instructional-prostores-penetration.trycloudflare.com",
+  "updatedAt": "2026-11-30T13:44:22.330Z",
+  "expiresAt": "2026-12-30T13:44:22.330Z",
+  "nonce": "26e39b46fafb66c43a4aa898d52d88cc",
   "payload": {
-    "wsUrl": "wss://lib-displaying-homework-baby.trycloudflare.com",
-    "httpUrl": "https://lib-displaying-homework-baby.trycloudflare.com",
-    "issuedAt": "2026-11-30T13:28:07.609Z",
-    "expiresAt": "2026-12-30T13:28:07.609Z",
-    "nonce": "5d62e20abd0f13118c1ae9e139c967e0"
+    "wsUrl": "wss://edition-instructional-prostores-penetration.trycloudflare.com",
+    "httpUrl": "https://edition-instructional-prostores-penetration.trycloudflare.com",
+    "issuedAt": "2026-11-30T13:44:22.330Z",
+    "expiresAt": "2026-12-30T13:44:22.330Z",
+    "nonce": "26e39b46fafb66c43a4aa898d52d88cc"
   },
-  "signature": "F9iOcUJmpEuiQPKvGTRCpbny4jVrPjhhV5bBB+nSLXeNq90oXQ/DJFcjsolCPGvm1Rg7hwunVevUPXIfgxek7A==",
+  "signature": "ymAxWkZvV70NRb7KTEmctOYykk8OcZeQgMHbqL8BFjHYYaxIuF6GUKKT0MaUpnDm+0AmFd7jD5Az5wPCbBb4Aw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

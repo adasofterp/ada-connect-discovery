@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://happened-php-envelope-grab.trycloudflare.com",
-  "httpUrl": "https://happened-php-envelope-grab.trycloudflare.com",
-  "updatedAt": "2026-11-30T21:08:52.236Z",
-  "expiresAt": "2026-12-30T21:08:52.236Z",
-  "nonce": "925d4dd2f0551c959e21951fefb31f3c",
+  "wsUrl": "wss://admissions-sbjct-appears-certificates.trycloudflare.com",
+  "httpUrl": "https://admissions-sbjct-appears-certificates.trycloudflare.com",
+  "updatedAt": "2026-11-30T21:19:17.312Z",
+  "expiresAt": "2026-12-30T21:19:17.312Z",
+  "nonce": "726ec63ec86383a90366cba989827d0a",
   "payload": {
-    "wsUrl": "wss://happened-php-envelope-grab.trycloudflare.com",
-    "httpUrl": "https://happened-php-envelope-grab.trycloudflare.com",
-    "issuedAt": "2026-11-30T21:08:52.236Z",
-    "expiresAt": "2026-12-30T21:08:52.236Z",
-    "nonce": "925d4dd2f0551c959e21951fefb31f3c"
+    "wsUrl": "wss://admissions-sbjct-appears-certificates.trycloudflare.com",
+    "httpUrl": "https://admissions-sbjct-appears-certificates.trycloudflare.com",
+    "issuedAt": "2026-11-30T21:19:17.312Z",
+    "expiresAt": "2026-12-30T21:19:17.312Z",
+    "nonce": "726ec63ec86383a90366cba989827d0a"
   },
-  "signature": "C7w7Viwrjkgx73mvCVTNoHxtpVLhJYhDTm3l4pkHmZSBURntncszP7RDDcKo1dAc592xxOm+uZzp7nlMbeu2mA==",
+  "signature": "iKJRhpz5rT0CS5tS63jHKOpGl8DFYfZ6PUV25zigwvfU456H6VLNOmXJXlW0hOJ4UY7yno7JYyNNAwIJB6loMQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

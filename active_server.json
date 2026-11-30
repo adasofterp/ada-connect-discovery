@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://college-physical-illustrations-buck.trycloudflare.com",
-  "httpUrl": "https://college-physical-illustrations-buck.trycloudflare.com",
-  "updatedAt": "2026-11-30T01:27:25.761Z",
-  "expiresAt": "2026-12-30T01:27:25.761Z",
-  "nonce": "4b4c0e30d624bb992738835bf065e815",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-11-30T01:41:24.644Z",
+  "expiresAt": "2026-12-30T01:41:24.644Z",
+  "nonce": "904ec6b16753dec06b73bcc0750356fa",
   "payload": {
-    "wsUrl": "wss://college-physical-illustrations-buck.trycloudflare.com",
-    "httpUrl": "https://college-physical-illustrations-buck.trycloudflare.com",
-    "issuedAt": "2026-11-30T01:27:25.761Z",
-    "expiresAt": "2026-12-30T01:27:25.761Z",
-    "nonce": "4b4c0e30d624bb992738835bf065e815"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-11-30T01:41:24.644Z",
+    "expiresAt": "2026-12-30T01:41:24.644Z",
+    "nonce": "904ec6b16753dec06b73bcc0750356fa"
   },
-  "signature": "GIJ75kFZ6fDfsAWwXg5O+sKrk4VmQw/AyPI6Mn7ZQXCG0PWINL4Pe9rFSdVBWhCe/k4V9KWSTZUGlgYxvD/FlA==",
+  "signature": "5ip2DKx2vg5No1eOsaBLQhQ49NsgVD/bawMyS+uhGwR4eNOc+C7hym9KzZXlZq0Rc0Zv8mW1brAV7aD46CPs3g==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

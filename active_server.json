@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://none-achievement-accidents-applicants.trycloudflare.com",
-  "httpUrl": "https://none-achievement-accidents-applicants.trycloudflare.com",
-  "updatedAt": "2026-11-30T08:14:29.176Z",
-  "expiresAt": "2026-12-30T08:14:29.176Z",
-  "nonce": "1342fbc5daf36e54c0086179daa55290",
+  "wsUrl": "wss://licensing-packs-usd-reporters.trycloudflare.com",
+  "httpUrl": "https://licensing-packs-usd-reporters.trycloudflare.com",
+  "updatedAt": "2026-11-30T08:30:53.769Z",
+  "expiresAt": "2026-12-30T08:30:53.769Z",
+  "nonce": "0049205ae1e21b7e59d00649f68c42a9",
   "payload": {
-    "wsUrl": "wss://none-achievement-accidents-applicants.trycloudflare.com",
-    "httpUrl": "https://none-achievement-accidents-applicants.trycloudflare.com",
-    "issuedAt": "2026-11-30T08:14:29.176Z",
-    "expiresAt": "2026-12-30T08:14:29.176Z",
-    "nonce": "1342fbc5daf36e54c0086179daa55290"
+    "wsUrl": "wss://licensing-packs-usd-reporters.trycloudflare.com",
+    "httpUrl": "https://licensing-packs-usd-reporters.trycloudflare.com",
+    "issuedAt": "2026-11-30T08:30:53.769Z",
+    "expiresAt": "2026-12-30T08:30:53.769Z",
+    "nonce": "0049205ae1e21b7e59d00649f68c42a9"
   },
-  "signature": "POqhxedqjTU/iMGCA06Rv9mkMZI9kblWKxyIMpLow9A7AFdlGjqzANZObrZOLYdt8KGc8GtYeeYsIo8RTpTQuQ==",
+  "signature": "ePslaCNmHbYO/PU+vEnATacFlQmwQCw6GVXxZRUClRIkSePQ/vDOFood1b9mHvS+RHh7CDuw/zseoRKZY6mvtg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

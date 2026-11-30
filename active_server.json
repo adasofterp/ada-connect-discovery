@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://specialists-msgstr-hosts-ends.trycloudflare.com",
-  "httpUrl": "https://specialists-msgstr-hosts-ends.trycloudflare.com",
-  "updatedAt": "2026-11-30T22:39:06.734Z",
-  "expiresAt": "2026-12-30T22:39:06.734Z",
-  "nonce": "cc133c80c7e20949196c8a0ca7218e2a",
+  "wsUrl": "wss://moses-miles-memorabilia-purpose.trycloudflare.com",
+  "httpUrl": "https://moses-miles-memorabilia-purpose.trycloudflare.com",
+  "updatedAt": "2026-11-30T22:49:31.497Z",
+  "expiresAt": "2026-12-30T22:49:31.497Z",
+  "nonce": "188c8ec5877949899db00251a0a6ce62",
   "payload": {
-    "wsUrl": "wss://specialists-msgstr-hosts-ends.trycloudflare.com",
-    "httpUrl": "https://specialists-msgstr-hosts-ends.trycloudflare.com",
-    "issuedAt": "2026-11-30T22:39:06.734Z",
-    "expiresAt": "2026-12-30T22:39:06.734Z",
-    "nonce": "cc133c80c7e20949196c8a0ca7218e2a"
+    "wsUrl": "wss://moses-miles-memorabilia-purpose.trycloudflare.com",
+    "httpUrl": "https://moses-miles-memorabilia-purpose.trycloudflare.com",
+    "issuedAt": "2026-11-30T22:49:31.497Z",
+    "expiresAt": "2026-12-30T22:49:31.497Z",
+    "nonce": "188c8ec5877949899db00251a0a6ce62"
   },
-  "signature": "iUH25wv/8FDge8FFjMYEjlLNlY2ZLgQtAl+L87c2InEzPBwCHDikBFqxQr8KJtA8HiHBvnoTDb5kC6XgfwYzAg==",
+  "signature": "e4fhG/B5viJI0X1TMCfjDmwXYPT7ZnvUZfu2/IT06sz/KwQDGvKiVf4lmiPbQRm7DRAnOnY5I58KCGSU6uH0Cw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

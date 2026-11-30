@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://moses-miles-memorabilia-purpose.trycloudflare.com",
-  "httpUrl": "https://moses-miles-memorabilia-purpose.trycloudflare.com",
-  "updatedAt": "2026-11-30T22:49:31.497Z",
-  "expiresAt": "2026-12-30T22:49:31.497Z",
-  "nonce": "188c8ec5877949899db00251a0a6ce62",
+  "wsUrl": "wss://sewing-tall-rescue-semi.trycloudflare.com",
+  "httpUrl": "https://sewing-tall-rescue-semi.trycloudflare.com",
+  "updatedAt": "2026-11-30T22:59:53.036Z",
+  "expiresAt": "2026-12-30T22:59:53.036Z",
+  "nonce": "042af38c328856c15184eafd6ceb1293",
   "payload": {
-    "wsUrl": "wss://moses-miles-memorabilia-purpose.trycloudflare.com",
-    "httpUrl": "https://moses-miles-memorabilia-purpose.trycloudflare.com",
-    "issuedAt": "2026-11-30T22:49:31.497Z",
-    "expiresAt": "2026-12-30T22:49:31.497Z",
-    "nonce": "188c8ec5877949899db00251a0a6ce62"
+    "wsUrl": "wss://sewing-tall-rescue-semi.trycloudflare.com",
+    "httpUrl": "https://sewing-tall-rescue-semi.trycloudflare.com",
+    "issuedAt": "2026-11-30T22:59:53.036Z",
+    "expiresAt": "2026-12-30T22:59:53.036Z",
+    "nonce": "042af38c328856c15184eafd6ceb1293"
   },
-  "signature": "e4fhG/B5viJI0X1TMCfjDmwXYPT7ZnvUZfu2/IT06sz/KwQDGvKiVf4lmiPbQRm7DRAnOnY5I58KCGSU6uH0Cw==",
+  "signature": "fmGCgJa4pQndbM6+Ok6cr83a6mI18tZBJYkEIUGZBMGgfYPE5QIWxMv9N+D+5wWapnLANyMe9rO/6x/v5CojZA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

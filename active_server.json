@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://general-trains-alien-estimate.trycloudflare.com",
-  "httpUrl": "https://general-trains-alien-estimate.trycloudflare.com",
-  "updatedAt": "2026-11-30T00:05:18.820Z",
-  "expiresAt": "2026-12-30T00:05:18.820Z",
-  "nonce": "ce8271fb3a0947dc9eaf91a4236d216e",
+  "wsUrl": "wss://burning-desire-minute-hopefully.trycloudflare.com",
+  "httpUrl": "https://burning-desire-minute-hopefully.trycloudflare.com",
+  "updatedAt": "2026-11-30T00:15:39.576Z",
+  "expiresAt": "2026-12-30T00:15:39.576Z",
+  "nonce": "572ee7dc3794abc4209c9dbff3d7b621",
   "payload": {
-    "wsUrl": "wss://general-trains-alien-estimate.trycloudflare.com",
-    "httpUrl": "https://general-trains-alien-estimate.trycloudflare.com",
-    "issuedAt": "2026-11-30T00:05:18.820Z",
-    "expiresAt": "2026-12-30T00:05:18.820Z",
-    "nonce": "ce8271fb3a0947dc9eaf91a4236d216e"
+    "wsUrl": "wss://burning-desire-minute-hopefully.trycloudflare.com",
+    "httpUrl": "https://burning-desire-minute-hopefully.trycloudflare.com",
+    "issuedAt": "2026-11-30T00:15:39.576Z",
+    "expiresAt": "2026-12-30T00:15:39.576Z",
+    "nonce": "572ee7dc3794abc4209c9dbff3d7b621"
   },
-  "signature": "ZU5MEa5LEkar94yPAL9t/nWbeGdGRE4EdocmU0Wjdli/eCPGmIA4qpV2F3e2ZOWGW2mqZLYzcKuh6sAnylV6wQ==",
+  "signature": "0C1I/qLj+Pp+74UPVXpqiAjQ3LyA383NdElDNMUqufvBDpnYwnn44TqawWYTIP+3KCP+Xb9qzn3tAG32lEDlxA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

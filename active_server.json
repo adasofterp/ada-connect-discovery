@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://cowboy-fortune-buck-exchange.trycloudflare.com",
-  "httpUrl": "https://cowboy-fortune-buck-exchange.trycloudflare.com",
-  "updatedAt": "2026-11-30T05:05:10.107Z",
-  "expiresAt": "2026-12-30T05:05:10.108Z",
-  "nonce": "a9b8b27973f3111fb9e47f808ec6123a",
+  "wsUrl": "wss://advocate-animated-notifications-metals.trycloudflare.com",
+  "httpUrl": "https://advocate-animated-notifications-metals.trycloudflare.com",
+  "updatedAt": "2026-11-30T05:40:14.761Z",
+  "expiresAt": "2026-12-30T05:40:14.761Z",
+  "nonce": "937178354645c1988b68539b4ede64b1",
   "payload": {
-    "wsUrl": "wss://cowboy-fortune-buck-exchange.trycloudflare.com",
-    "httpUrl": "https://cowboy-fortune-buck-exchange.trycloudflare.com",
-    "issuedAt": "2026-11-30T05:05:10.107Z",
-    "expiresAt": "2026-12-30T05:05:10.108Z",
-    "nonce": "a9b8b27973f3111fb9e47f808ec6123a"
+    "wsUrl": "wss://advocate-animated-notifications-metals.trycloudflare.com",
+    "httpUrl": "https://advocate-animated-notifications-metals.trycloudflare.com",
+    "issuedAt": "2026-11-30T05:40:14.761Z",
+    "expiresAt": "2026-12-30T05:40:14.761Z",
+    "nonce": "937178354645c1988b68539b4ede64b1"
   },
-  "signature": "IH2VtCUbt7ZbLnHIrZl3p4cIRTOU/cFvbZiq59/yFsHQcgYF8yKupQXhBX+nqbYJMYVjWx7Zc61NXbr1cKI15w==",
+  "signature": "2yRLqvqNQ8e+mX5WcFNM28C9+fn9b5EnTWq94J7X2GPLc8Z/IjuEVS/zS8JJHGrrK0MNXGKeXtXgkYH85ENkDA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

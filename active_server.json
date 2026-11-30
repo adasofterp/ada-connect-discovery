@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://gardens-eddie-swimming-quarterly.trycloudflare.com",
-  "httpUrl": "https://gardens-eddie-swimming-quarterly.trycloudflare.com",
-  "updatedAt": "2026-11-30T01:46:33.392Z",
-  "expiresAt": "2026-12-30T01:46:33.392Z",
-  "nonce": "55129c8341978c41ae74693b36c9f97b",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-11-30T02:35:42.746Z",
+  "expiresAt": "2026-12-30T02:35:42.746Z",
+  "nonce": "82f3153d52f633c256e73fd31af496a1",
   "payload": {
-    "wsUrl": "wss://gardens-eddie-swimming-quarterly.trycloudflare.com",
-    "httpUrl": "https://gardens-eddie-swimming-quarterly.trycloudflare.com",
-    "issuedAt": "2026-11-30T01:46:33.392Z",
-    "expiresAt": "2026-12-30T01:46:33.392Z",
-    "nonce": "55129c8341978c41ae74693b36c9f97b"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-11-30T02:35:42.746Z",
+    "expiresAt": "2026-12-30T02:35:42.746Z",
+    "nonce": "82f3153d52f633c256e73fd31af496a1"
   },
-  "signature": "ob4jCPAZUvi56/95dOGHU/znANuRnYG1IzB1bMRuevLJlDzg36qGUrJoXSWP/NMz5bnXeI7f/f+rVbq+rX5ueg==",
+  "signature": "0lQevrBWBZtI/uuBZQw4m+JqGOrpIoxK6AoyjiOOEAXWhrKg3V1GJOoC2N2vboEdB3rAWZ87BQHKVlkYz9KOQQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

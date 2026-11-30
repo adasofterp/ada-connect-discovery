@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://edition-instructional-prostores-penetration.trycloudflare.com",
-  "httpUrl": "https://edition-instructional-prostores-penetration.trycloudflare.com",
-  "updatedAt": "2026-11-30T13:44:22.330Z",
-  "expiresAt": "2026-12-30T13:44:22.330Z",
-  "nonce": "26e39b46fafb66c43a4aa898d52d88cc",
+  "wsUrl": "wss://reported-enjoy-path-containers.trycloudflare.com",
+  "httpUrl": "https://reported-enjoy-path-containers.trycloudflare.com",
+  "updatedAt": "2026-11-30T14:03:12.933Z",
+  "expiresAt": "2026-12-30T14:03:12.933Z",
+  "nonce": "76c136b4327461da2fbdba277a5e1325",
   "payload": {
-    "wsUrl": "wss://edition-instructional-prostores-penetration.trycloudflare.com",
-    "httpUrl": "https://edition-instructional-prostores-penetration.trycloudflare.com",
-    "issuedAt": "2026-11-30T13:44:22.330Z",
-    "expiresAt": "2026-12-30T13:44:22.330Z",
-    "nonce": "26e39b46fafb66c43a4aa898d52d88cc"
+    "wsUrl": "wss://reported-enjoy-path-containers.trycloudflare.com",
+    "httpUrl": "https://reported-enjoy-path-containers.trycloudflare.com",
+    "issuedAt": "2026-11-30T14:03:12.933Z",
+    "expiresAt": "2026-12-30T14:03:12.933Z",
+    "nonce": "76c136b4327461da2fbdba277a5e1325"
   },
-  "signature": "ymAxWkZvV70NRb7KTEmctOYykk8OcZeQgMHbqL8BFjHYYaxIuF6GUKKT0MaUpnDm+0AmFd7jD5Az5wPCbBb4Aw==",
+  "signature": "qwmx0iVxMbPMYWWM4WW+lRXFHmztGAP/P06tifzGcF8qYRuiib+tw8t926eDiElYyJaidnTlWkfiABtoevQ9ww==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

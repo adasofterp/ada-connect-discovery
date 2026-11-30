@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://flyer-salaries-lat-overall.trycloudflare.com",
-  "httpUrl": "https://flyer-salaries-lat-overall.trycloudflare.com",
-  "updatedAt": "2026-11-30T04:35:25.536Z",
-  "expiresAt": "2026-12-30T04:35:25.536Z",
-  "nonce": "28d99b0d8996857bd59556fd634584dd",
+  "wsUrl": "wss://marker-ranking-britannica-christina.trycloudflare.com",
+  "httpUrl": "https://marker-ranking-britannica-christina.trycloudflare.com",
+  "updatedAt": "2026-11-30T04:44:18.029Z",
+  "expiresAt": "2026-12-30T04:44:18.029Z",
+  "nonce": "b2596b13bb8099bbb50629424a920e59",
   "payload": {
-    "wsUrl": "wss://flyer-salaries-lat-overall.trycloudflare.com",
-    "httpUrl": "https://flyer-salaries-lat-overall.trycloudflare.com",
-    "issuedAt": "2026-11-30T04:35:25.536Z",
-    "expiresAt": "2026-12-30T04:35:25.536Z",
-    "nonce": "28d99b0d8996857bd59556fd634584dd"
+    "wsUrl": "wss://marker-ranking-britannica-christina.trycloudflare.com",
+    "httpUrl": "https://marker-ranking-britannica-christina.trycloudflare.com",
+    "issuedAt": "2026-11-30T04:44:18.029Z",
+    "expiresAt": "2026-12-30T04:44:18.029Z",
+    "nonce": "b2596b13bb8099bbb50629424a920e59"
   },
-  "signature": "oEVvZ/Ph2z48ShjpZO9q1Wz8n3/MIqrYOMCxzSm5YPJSYVAe1W4/iZVGVI68EFXgw8t6ak3lEWNnPiMqEqgtLg==",
+  "signature": "7L+hp1sb0uWn3Xw5gOvF9lUh3/W/YstEBQdCncMvd1ipb99t7wB0dKgW0A6BcRrH2Dh8JZ5yG66FAaIoWIQ6sw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

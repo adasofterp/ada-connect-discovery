@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://revelation-jews-habits-thought.trycloudflare.com",
-  "httpUrl": "https://revelation-jews-habits-thought.trycloudflare.com",
-  "updatedAt": "2026-11-30T23:10:19.211Z",
-  "expiresAt": "2026-12-30T23:10:19.211Z",
-  "nonce": "8bee2d7163ebe1a6821d2c9526b2dab0",
+  "wsUrl": "wss://lists-talked-messages-bottom.trycloudflare.com",
+  "httpUrl": "https://lists-talked-messages-bottom.trycloudflare.com",
+  "updatedAt": "2026-11-30T23:20:43.860Z",
+  "expiresAt": "2026-12-30T23:20:43.860Z",
+  "nonce": "fd39c03d4a8d4915ab890815b3eef04e",
   "payload": {
-    "wsUrl": "wss://revelation-jews-habits-thought.trycloudflare.com",
-    "httpUrl": "https://revelation-jews-habits-thought.trycloudflare.com",
-    "issuedAt": "2026-11-30T23:10:19.211Z",
-    "expiresAt": "2026-12-30T23:10:19.211Z",
-    "nonce": "8bee2d7163ebe1a6821d2c9526b2dab0"
+    "wsUrl": "wss://lists-talked-messages-bottom.trycloudflare.com",
+    "httpUrl": "https://lists-talked-messages-bottom.trycloudflare.com",
+    "issuedAt": "2026-11-30T23:20:43.860Z",
+    "expiresAt": "2026-12-30T23:20:43.860Z",
+    "nonce": "fd39c03d4a8d4915ab890815b3eef04e"
   },
-  "signature": "9EYL4QiGb0jXWvd303QTXFHw3NyEQvccK+zwAMgkNlK2ka3rS9JuBDobBYZklTXCowaqFSVTBp+Fkzl49kDszg==",
+  "signature": "61BfkqnMEciXcNjVTsoTTc30GxYg1bBFkRzyVSFLXu5PNU3Pmo6QL5vo9V3dRlrK+nD+nTKvuk1qKxmaNJsT8A==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

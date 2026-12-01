@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://loads-princess-remove-input.trycloudflare.com",
-  "httpUrl": "https://loads-princess-remove-input.trycloudflare.com",
-  "updatedAt": "2026-12-01T05:03:15.213Z",
-  "expiresAt": "2026-12-31T05:03:15.213Z",
-  "nonce": "be2a2d6f9b91318a0dc7b87032517dbc",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-12-01T06:53:12.308Z",
+  "expiresAt": "2026-12-31T06:53:12.308Z",
+  "nonce": "ef6eee86c823501439524f1fa2c33793",
   "payload": {
-    "wsUrl": "wss://loads-princess-remove-input.trycloudflare.com",
-    "httpUrl": "https://loads-princess-remove-input.trycloudflare.com",
-    "issuedAt": "2026-12-01T05:03:15.213Z",
-    "expiresAt": "2026-12-31T05:03:15.213Z",
-    "nonce": "be2a2d6f9b91318a0dc7b87032517dbc"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-12-01T06:53:12.308Z",
+    "expiresAt": "2026-12-31T06:53:12.308Z",
+    "nonce": "ef6eee86c823501439524f1fa2c33793"
   },
-  "signature": "ZxgQstawsQw6br/P6WqDgoS+YsYs6WZrJ6F0xH6R2mDQKtPBL3d1vVUSdkfd/vKBfYwdT7luApf4J/zoKhOlRg==",
+  "signature": "iT67ED4ivIRSpuEtvtvCwFJ0sU4Harxz6cPCTzoLYKxmMZ3PI6OucRKZKTxdZ/QHi3DxI3gBDVz360eELuXlQQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

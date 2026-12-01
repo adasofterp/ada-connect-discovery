@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://swap-animated-bug-convertible.trycloudflare.com",
-  "httpUrl": "https://swap-animated-bug-convertible.trycloudflare.com",
-  "updatedAt": "2026-12-01T02:08:11.056Z",
-  "expiresAt": "2026-12-31T02:08:11.056Z",
-  "nonce": "dbf91b2f3c4e1148b6143ae65f73f8a0",
+  "wsUrl": "wss://revolutionary-feed-evident-characters.trycloudflare.com",
+  "httpUrl": "https://revolutionary-feed-evident-characters.trycloudflare.com",
+  "updatedAt": "2026-12-01T02:27:33.768Z",
+  "expiresAt": "2026-12-31T02:27:33.768Z",
+  "nonce": "c92e33f724374468955ce0251bbafd3e",
   "payload": {
-    "wsUrl": "wss://swap-animated-bug-convertible.trycloudflare.com",
-    "httpUrl": "https://swap-animated-bug-convertible.trycloudflare.com",
-    "issuedAt": "2026-12-01T02:08:11.056Z",
-    "expiresAt": "2026-12-31T02:08:11.056Z",
-    "nonce": "dbf91b2f3c4e1148b6143ae65f73f8a0"
+    "wsUrl": "wss://revolutionary-feed-evident-characters.trycloudflare.com",
+    "httpUrl": "https://revolutionary-feed-evident-characters.trycloudflare.com",
+    "issuedAt": "2026-12-01T02:27:33.768Z",
+    "expiresAt": "2026-12-31T02:27:33.768Z",
+    "nonce": "c92e33f724374468955ce0251bbafd3e"
   },
-  "signature": "IlILiz4K5Kqi12t0cJxOWMS+kG+0cH8q5AwBKm6c0QRv/eF02SZV5XcXfK2T6kRwdcjlXLs/0c+iy6HTGqDVpA==",
+  "signature": "PXgoqPs4hwppJWJkJHuUrsQSU41he3pAY7VuRmxtVr8mkoMhrv/u2apaeE1wPcNWvHJDw1weGZ7+c2OwpnVnrA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

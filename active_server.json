@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://feeling-sacrifice-subscribe-wiley.trycloudflare.com",
-  "httpUrl": "https://feeling-sacrifice-subscribe-wiley.trycloudflare.com",
-  "updatedAt": "2026-12-01T09:47:26.036Z",
-  "expiresAt": "2026-12-31T09:47:26.036Z",
-  "nonce": "9a684dccef346d3f3d7aa364be6e6223",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-12-01T12:18:17.929Z",
+  "expiresAt": "2026-12-31T12:18:17.929Z",
+  "nonce": "9272d71760cf4a57364217852c7e731e",
   "payload": {
-    "wsUrl": "wss://feeling-sacrifice-subscribe-wiley.trycloudflare.com",
-    "httpUrl": "https://feeling-sacrifice-subscribe-wiley.trycloudflare.com",
-    "issuedAt": "2026-12-01T09:47:26.036Z",
-    "expiresAt": "2026-12-31T09:47:26.036Z",
-    "nonce": "9a684dccef346d3f3d7aa364be6e6223"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-12-01T12:18:17.929Z",
+    "expiresAt": "2026-12-31T12:18:17.929Z",
+    "nonce": "9272d71760cf4a57364217852c7e731e"
   },
-  "signature": "19KmTNYshknZST/fO+P265HvYjZtf5c6++YmMzlSD6XqSFW7eVkXL2bvdmYVBrIdG/PGqaoDLK2cwVSBMyQaZA==",
+  "signature": "Xh84wDZLkyXXjQ2/lU302KfHuSkPzrQxo90/Dnm5lfOg6Iu+vsumz4xFwQZ99BzVrj3Nv5Da87afPkKzZICBYg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

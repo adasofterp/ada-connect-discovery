@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://quizzes-bizrate-goal-lamp.trycloudflare.com",
-  "httpUrl": "https://quizzes-bizrate-goal-lamp.trycloudflare.com",
-  "updatedAt": "2026-12-01T06:58:23.091Z",
-  "expiresAt": "2026-12-31T06:58:23.091Z",
-  "nonce": "6d64bb6ec91b146e67d8354f1e0ed5ce",
+  "wsUrl": "wss://suburban-belts-partly-spoken.trycloudflare.com",
+  "httpUrl": "https://suburban-belts-partly-spoken.trycloudflare.com",
+  "updatedAt": "2026-12-01T07:20:41.491Z",
+  "expiresAt": "2026-12-31T07:20:41.491Z",
+  "nonce": "ec9c7717781cb0f4338bfcb46171e508",
   "payload": {
-    "wsUrl": "wss://quizzes-bizrate-goal-lamp.trycloudflare.com",
-    "httpUrl": "https://quizzes-bizrate-goal-lamp.trycloudflare.com",
-    "issuedAt": "2026-12-01T06:58:23.091Z",
-    "expiresAt": "2026-12-31T06:58:23.091Z",
-    "nonce": "6d64bb6ec91b146e67d8354f1e0ed5ce"
+    "wsUrl": "wss://suburban-belts-partly-spoken.trycloudflare.com",
+    "httpUrl": "https://suburban-belts-partly-spoken.trycloudflare.com",
+    "issuedAt": "2026-12-01T07:20:41.491Z",
+    "expiresAt": "2026-12-31T07:20:41.491Z",
+    "nonce": "ec9c7717781cb0f4338bfcb46171e508"
   },
-  "signature": "wyFaveOM/YcZ7ygUo5FUkm9r9G5CdG8xne2/Z+/aJkP1EjXW6w/r6QL2ph5VeUGghdxVeGWEhOwi9cRyaRkOhw==",
+  "signature": "p14JWbmtMfAFaIQ9swugo7QyV0nolH2BbRzo6lUT7aszXYqbgSF7xvH1jxapoyEyS4Ay+DXexPfbVFZ+eizCdQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

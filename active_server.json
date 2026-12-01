@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-12-01T06:53:12.308Z",
-  "expiresAt": "2026-12-31T06:53:12.308Z",
-  "nonce": "ef6eee86c823501439524f1fa2c33793",
+  "wsUrl": "wss://quizzes-bizrate-goal-lamp.trycloudflare.com",
+  "httpUrl": "https://quizzes-bizrate-goal-lamp.trycloudflare.com",
+  "updatedAt": "2026-12-01T06:58:23.091Z",
+  "expiresAt": "2026-12-31T06:58:23.091Z",
+  "nonce": "6d64bb6ec91b146e67d8354f1e0ed5ce",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-12-01T06:53:12.308Z",
-    "expiresAt": "2026-12-31T06:53:12.308Z",
-    "nonce": "ef6eee86c823501439524f1fa2c33793"
+    "wsUrl": "wss://quizzes-bizrate-goal-lamp.trycloudflare.com",
+    "httpUrl": "https://quizzes-bizrate-goal-lamp.trycloudflare.com",
+    "issuedAt": "2026-12-01T06:58:23.091Z",
+    "expiresAt": "2026-12-31T06:58:23.091Z",
+    "nonce": "6d64bb6ec91b146e67d8354f1e0ed5ce"
   },
-  "signature": "iT67ED4ivIRSpuEtvtvCwFJ0sU4Harxz6cPCTzoLYKxmMZ3PI6OucRKZKTxdZ/QHi3DxI3gBDVz360eELuXlQQ==",
+  "signature": "wyFaveOM/YcZ7ygUo5FUkm9r9G5CdG8xne2/Z+/aJkP1EjXW6w/r6QL2ph5VeUGghdxVeGWEhOwi9cRyaRkOhw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

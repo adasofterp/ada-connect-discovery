@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://decor-funeral-newfoundland-pizza.trycloudflare.com",
-  "httpUrl": "https://decor-funeral-newfoundland-pizza.trycloudflare.com",
-  "updatedAt": "2026-12-01T03:09:13.107Z",
-  "expiresAt": "2026-12-31T03:09:13.107Z",
-  "nonce": "84246a50fcdd1407cd476cd5d42625cb",
+  "wsUrl": "wss://behaviour-shoot-diploma-covered.trycloudflare.com",
+  "httpUrl": "https://behaviour-shoot-diploma-covered.trycloudflare.com",
+  "updatedAt": "2026-12-01T03:14:51.475Z",
+  "expiresAt": "2026-12-31T03:14:51.475Z",
+  "nonce": "9c2cfbdedb021ea6b23f3d3f86dd924c",
   "payload": {
-    "wsUrl": "wss://decor-funeral-newfoundland-pizza.trycloudflare.com",
-    "httpUrl": "https://decor-funeral-newfoundland-pizza.trycloudflare.com",
-    "issuedAt": "2026-12-01T03:09:13.107Z",
-    "expiresAt": "2026-12-31T03:09:13.107Z",
-    "nonce": "84246a50fcdd1407cd476cd5d42625cb"
+    "wsUrl": "wss://behaviour-shoot-diploma-covered.trycloudflare.com",
+    "httpUrl": "https://behaviour-shoot-diploma-covered.trycloudflare.com",
+    "issuedAt": "2026-12-01T03:14:51.475Z",
+    "expiresAt": "2026-12-31T03:14:51.475Z",
+    "nonce": "9c2cfbdedb021ea6b23f3d3f86dd924c"
   },
-  "signature": "Q71570wmUA2bpikLvB6aza25fG9ya+NlcEsjRAQUpzr8sILU5OXbqj+wCBgtFYyFtpbuv2UkotdYcvDivX9r7A==",
+  "signature": "XJA5PV0qFIPUOvpCNvcYz9jdj5Rf9WGxmqFqRqxYZSmeuF4NL+aYgvJaPl4RRvgffko80Gvp80RK2CoPz8B+Pg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

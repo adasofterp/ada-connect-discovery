@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://builds-equipped-reserved-say.trycloudflare.com",
-  "httpUrl": "https://builds-equipped-reserved-say.trycloudflare.com",
-  "updatedAt": "2026-12-01T15:34:00.818Z",
-  "expiresAt": "2026-12-31T15:34:00.818Z",
-  "nonce": "f1772edae9f57afe6b849dd5f5ebeaa1",
+  "wsUrl": "wss://humanity-photographer-conversion-diy.trycloudflare.com",
+  "httpUrl": "https://humanity-photographer-conversion-diy.trycloudflare.com",
+  "updatedAt": "2026-12-01T15:34:39.566Z",
+  "expiresAt": "2026-12-31T15:34:39.566Z",
+  "nonce": "a6baf5489f4893ce1a0b4f75516f55ea",
   "payload": {
-    "wsUrl": "wss://builds-equipped-reserved-say.trycloudflare.com",
-    "httpUrl": "https://builds-equipped-reserved-say.trycloudflare.com",
-    "issuedAt": "2026-12-01T15:34:00.818Z",
-    "expiresAt": "2026-12-31T15:34:00.818Z",
-    "nonce": "f1772edae9f57afe6b849dd5f5ebeaa1"
+    "wsUrl": "wss://humanity-photographer-conversion-diy.trycloudflare.com",
+    "httpUrl": "https://humanity-photographer-conversion-diy.trycloudflare.com",
+    "issuedAt": "2026-12-01T15:34:39.566Z",
+    "expiresAt": "2026-12-31T15:34:39.566Z",
+    "nonce": "a6baf5489f4893ce1a0b4f75516f55ea"
   },
-  "signature": "jybgtWFVQzum+YGPPpBqj547THEIiL9X33e1aXpC8QsAy5SBC+uymo6T6izcDa9ZIOOxff3gRpBorHNHwOrBqw==",
+  "signature": "ENdDvQO+KEVhT9IW/GRe5H6RiXEb8Drm9om2xX3NAV2AX2LjpazcOnNYtH5u3JRwjShYtjemakyQi4MRsPHIgQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

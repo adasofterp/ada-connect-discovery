@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://recommends-necklace-vii-campbell.trycloudflare.com",
-  "httpUrl": "https://recommends-necklace-vii-campbell.trycloudflare.com",
-  "updatedAt": "2026-11-30T23:55:54.031Z",
-  "expiresAt": "2026-12-30T23:55:54.031Z",
-  "nonce": "57669f28b48e167ff360d3d9e1b64f57",
+  "wsUrl": "wss://trader-italic-col-feeling.trycloudflare.com",
+  "httpUrl": "https://trader-italic-col-feeling.trycloudflare.com",
+  "updatedAt": "2026-12-01T00:06:29.291Z",
+  "expiresAt": "2026-12-31T00:06:29.291Z",
+  "nonce": "8d2a2695b82208724a9a6a2fcf49a2ab",
   "payload": {
-    "wsUrl": "wss://recommends-necklace-vii-campbell.trycloudflare.com",
-    "httpUrl": "https://recommends-necklace-vii-campbell.trycloudflare.com",
-    "issuedAt": "2026-11-30T23:55:54.031Z",
-    "expiresAt": "2026-12-30T23:55:54.031Z",
-    "nonce": "57669f28b48e167ff360d3d9e1b64f57"
+    "wsUrl": "wss://trader-italic-col-feeling.trycloudflare.com",
+    "httpUrl": "https://trader-italic-col-feeling.trycloudflare.com",
+    "issuedAt": "2026-12-01T00:06:29.291Z",
+    "expiresAt": "2026-12-31T00:06:29.291Z",
+    "nonce": "8d2a2695b82208724a9a6a2fcf49a2ab"
   },
-  "signature": "dO2lDU0ml9QKKwJllTZD9CWos4Qo1NwNFbg3PIOdZrNduOC4hgTYu6xlDH5RsDPVopNW5MGydqzaPAx0NazpTg==",
+  "signature": "RSDIWSHYudaYm6a2Sg1xvywL844aDC8ZWsiyMDrRoEvIpRg/3itflQhT7qiqa75iDXHxCmju3CjXEcpSzzgGjw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

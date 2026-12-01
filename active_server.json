@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://trader-italic-col-feeling.trycloudflare.com",
-  "httpUrl": "https://trader-italic-col-feeling.trycloudflare.com",
-  "updatedAt": "2026-12-01T00:06:29.291Z",
-  "expiresAt": "2026-12-31T00:06:29.291Z",
-  "nonce": "8d2a2695b82208724a9a6a2fcf49a2ab",
+  "wsUrl": "wss://mall-agents-league-dosage.trycloudflare.com",
+  "httpUrl": "https://mall-agents-league-dosage.trycloudflare.com",
+  "updatedAt": "2026-12-01T00:35:57.558Z",
+  "expiresAt": "2026-12-31T00:35:57.558Z",
+  "nonce": "a21030eceea75c251ea43f52c9e6fd94",
   "payload": {
-    "wsUrl": "wss://trader-italic-col-feeling.trycloudflare.com",
-    "httpUrl": "https://trader-italic-col-feeling.trycloudflare.com",
-    "issuedAt": "2026-12-01T00:06:29.291Z",
-    "expiresAt": "2026-12-31T00:06:29.291Z",
-    "nonce": "8d2a2695b82208724a9a6a2fcf49a2ab"
+    "wsUrl": "wss://mall-agents-league-dosage.trycloudflare.com",
+    "httpUrl": "https://mall-agents-league-dosage.trycloudflare.com",
+    "issuedAt": "2026-12-01T00:35:57.558Z",
+    "expiresAt": "2026-12-31T00:35:57.558Z",
+    "nonce": "a21030eceea75c251ea43f52c9e6fd94"
   },
-  "signature": "RSDIWSHYudaYm6a2Sg1xvywL844aDC8ZWsiyMDrRoEvIpRg/3itflQhT7qiqa75iDXHxCmju3CjXEcpSzzgGjw==",
+  "signature": "mKZZA3P+o8qWmccWmfb59cwTiRPGL64AWViK+ehMfgidJzgKPvRjKSfnH/L3LuLRaWq+Aw+SbzDghYqgDu5TXw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

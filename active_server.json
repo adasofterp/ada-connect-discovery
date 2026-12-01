@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://humanity-photographer-conversion-diy.trycloudflare.com",
-  "httpUrl": "https://humanity-photographer-conversion-diy.trycloudflare.com",
-  "updatedAt": "2026-12-01T15:34:39.566Z",
-  "expiresAt": "2026-12-31T15:34:39.566Z",
-  "nonce": "a6baf5489f4893ce1a0b4f75516f55ea",
+  "wsUrl": "wss://trails-myers-riding-kingston.trycloudflare.com",
+  "httpUrl": "https://trails-myers-riding-kingston.trycloudflare.com",
+  "updatedAt": "2026-12-01T15:35:07.044Z",
+  "expiresAt": "2026-12-31T15:35:07.044Z",
+  "nonce": "64c2ea2bff41690efc7c43df8bfb5201",
   "payload": {
-    "wsUrl": "wss://humanity-photographer-conversion-diy.trycloudflare.com",
-    "httpUrl": "https://humanity-photographer-conversion-diy.trycloudflare.com",
-    "issuedAt": "2026-12-01T15:34:39.566Z",
-    "expiresAt": "2026-12-31T15:34:39.566Z",
-    "nonce": "a6baf5489f4893ce1a0b4f75516f55ea"
+    "wsUrl": "wss://trails-myers-riding-kingston.trycloudflare.com",
+    "httpUrl": "https://trails-myers-riding-kingston.trycloudflare.com",
+    "issuedAt": "2026-12-01T15:35:07.044Z",
+    "expiresAt": "2026-12-31T15:35:07.044Z",
+    "nonce": "64c2ea2bff41690efc7c43df8bfb5201"
   },
-  "signature": "ENdDvQO+KEVhT9IW/GRe5H6RiXEb8Drm9om2xX3NAV2AX2LjpazcOnNYtH5u3JRwjShYtjemakyQi4MRsPHIgQ==",
+  "signature": "NyA4glUQ3n/yoj19hmBcfpKbkQumfU0gMOFXBrznI8ACk7Iyd7tGkoeCNFgvonyun36Gj6Caef8KntggJU6WFA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

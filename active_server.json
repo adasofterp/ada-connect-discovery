@@ -1,17 +1,17 @@
 {
   "wsUrl": "wss://instrumentation-liberty-realize-inside.trycloudflare.com",
   "httpUrl": "https://instrumentation-liberty-realize-inside.trycloudflare.com",
-  "updatedAt": "2026-12-01T01:37:00.063Z",
-  "expiresAt": "2026-12-31T01:37:00.063Z",
-  "nonce": "8ce2f88ab48b9a0af994c65909e21436",
+  "updatedAt": "2026-12-01T01:42:07.646Z",
+  "expiresAt": "2026-12-31T01:42:07.646Z",
+  "nonce": "8dede1ce89984873f174e24f7653e7c7",
   "payload": {
     "wsUrl": "wss://instrumentation-liberty-realize-inside.trycloudflare.com",
     "httpUrl": "https://instrumentation-liberty-realize-inside.trycloudflare.com",
-    "issuedAt": "2026-12-01T01:37:00.063Z",
-    "expiresAt": "2026-12-31T01:37:00.063Z",
-    "nonce": "8ce2f88ab48b9a0af994c65909e21436"
+    "issuedAt": "2026-12-01T01:42:07.646Z",
+    "expiresAt": "2026-12-31T01:42:07.646Z",
+    "nonce": "8dede1ce89984873f174e24f7653e7c7"
   },
-  "signature": "0fJkZ0gnDd03kQktTwuo0Z0wSlwEQHHVKeO1NfrYjSJH9uED1a4zo7wdX+Zo+JLQH2YwOwrUiyh8A5tQG4a4SA==",
+  "signature": "0z0OZEYKjLBXjouWeSO2JRJgZZnyg+/K5xbkGYuqGxsLiQPeCOIoRkjeQQhYivH+7AVSya5xAkmQf2aBylu7PQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

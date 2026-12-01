@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://happy-holiday-var-gilbert.trycloudflare.com",
-  "httpUrl": "https://happy-holiday-var-gilbert.trycloudflare.com",
-  "updatedAt": "2026-12-01T04:25:45.555Z",
-  "expiresAt": "2026-12-31T04:25:45.555Z",
-  "nonce": "44a2aa32de9f088bb12d0007ad6c42dd",
+  "wsUrl": "wss://stood-ringtones-occasions-ccd.trycloudflare.com",
+  "httpUrl": "https://stood-ringtones-occasions-ccd.trycloudflare.com",
+  "updatedAt": "2026-12-01T04:31:53.492Z",
+  "expiresAt": "2026-12-31T04:31:53.492Z",
+  "nonce": "e5954088f8217f181e5d24d6b752fc85",
   "payload": {
-    "wsUrl": "wss://happy-holiday-var-gilbert.trycloudflare.com",
-    "httpUrl": "https://happy-holiday-var-gilbert.trycloudflare.com",
-    "issuedAt": "2026-12-01T04:25:45.555Z",
-    "expiresAt": "2026-12-31T04:25:45.555Z",
-    "nonce": "44a2aa32de9f088bb12d0007ad6c42dd"
+    "wsUrl": "wss://stood-ringtones-occasions-ccd.trycloudflare.com",
+    "httpUrl": "https://stood-ringtones-occasions-ccd.trycloudflare.com",
+    "issuedAt": "2026-12-01T04:31:53.492Z",
+    "expiresAt": "2026-12-31T04:31:53.492Z",
+    "nonce": "e5954088f8217f181e5d24d6b752fc85"
   },
-  "signature": "BVg+8DWAIQMwKQ8/0Fjn9doy5CM+rbPS8Kg1vL7ja2lhsMf8ZMzLU1Ge1SonxKWQrlN7UDyWvzlGnzMJzP8NxA==",
+  "signature": "R3dUgd8S43ljdGrnBTtbRYAOm3sqx9zKR3OJReBBGDXBE/S3Eue6qDnkIai2W7BZSNYhnIwZ2PzPHjycAV6j7A==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

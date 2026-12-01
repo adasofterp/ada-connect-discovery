@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-12-01T12:44:49.009Z",
-  "expiresAt": "2026-12-31T12:44:49.009Z",
-  "nonce": "6950804630a3bf693cfc62ffab8c2a2a",
+  "wsUrl": "wss://implies-standings-options-reef.trycloudflare.com",
+  "httpUrl": "https://implies-standings-options-reef.trycloudflare.com",
+  "updatedAt": "2026-12-01T12:55:19.326Z",
+  "expiresAt": "2026-12-31T12:55:19.326Z",
+  "nonce": "1deea080dfdbfb0cfbf5d6e27677e384",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-12-01T12:44:49.009Z",
-    "expiresAt": "2026-12-31T12:44:49.009Z",
-    "nonce": "6950804630a3bf693cfc62ffab8c2a2a"
+    "wsUrl": "wss://implies-standings-options-reef.trycloudflare.com",
+    "httpUrl": "https://implies-standings-options-reef.trycloudflare.com",
+    "issuedAt": "2026-12-01T12:55:19.326Z",
+    "expiresAt": "2026-12-31T12:55:19.326Z",
+    "nonce": "1deea080dfdbfb0cfbf5d6e27677e384"
   },
-  "signature": "5Y+PpUQkR4WLDLO8T8+5mu1yAD1nF8oV1G71oZ/aQdFSpgBj7D+gS5StgMNMJpWrnPH7X2BwnA+V2maEddvarw==",
+  "signature": "HgZkg+8mh8nhwJXOnJPP/On/6xeNswPKXL6BhxrvonmkGcAFFsv9oCOGhZQqcKIlsaj3NFKwr/Ok2uEMU0Ucvg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

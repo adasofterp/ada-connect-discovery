@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://mall-agents-league-dosage.trycloudflare.com",
-  "httpUrl": "https://mall-agents-league-dosage.trycloudflare.com",
-  "updatedAt": "2026-12-01T00:35:57.558Z",
-  "expiresAt": "2026-12-31T00:35:57.558Z",
-  "nonce": "a21030eceea75c251ea43f52c9e6fd94",
+  "wsUrl": "wss://specialists-solely-cute-designing.trycloudflare.com",
+  "httpUrl": "https://specialists-solely-cute-designing.trycloudflare.com",
+  "updatedAt": "2026-12-01T00:46:23.321Z",
+  "expiresAt": "2026-12-31T00:46:23.321Z",
+  "nonce": "3611dd9d46471ff442f7e8ebac6bf538",
   "payload": {
-    "wsUrl": "wss://mall-agents-league-dosage.trycloudflare.com",
-    "httpUrl": "https://mall-agents-league-dosage.trycloudflare.com",
-    "issuedAt": "2026-12-01T00:35:57.558Z",
-    "expiresAt": "2026-12-31T00:35:57.558Z",
-    "nonce": "a21030eceea75c251ea43f52c9e6fd94"
+    "wsUrl": "wss://specialists-solely-cute-designing.trycloudflare.com",
+    "httpUrl": "https://specialists-solely-cute-designing.trycloudflare.com",
+    "issuedAt": "2026-12-01T00:46:23.321Z",
+    "expiresAt": "2026-12-31T00:46:23.321Z",
+    "nonce": "3611dd9d46471ff442f7e8ebac6bf538"
   },
-  "signature": "mKZZA3P+o8qWmccWmfb59cwTiRPGL64AWViK+ehMfgidJzgKPvRjKSfnH/L3LuLRaWq+Aw+SbzDghYqgDu5TXw==",
+  "signature": "aGEegqBobvK/G/TvVXhG3ImBZ9+bo9Jy6Z06W/KrH9ZkUkNQRKeZWdmCF2Ln0MLssrSAtonFluziU3WrRpTtpg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

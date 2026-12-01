@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://moore-medicines-aud-garmin.trycloudflare.com",
-  "httpUrl": "https://moore-medicines-aud-garmin.trycloudflare.com",
-  "updatedAt": "2026-12-01T14:20:53.591Z",
-  "expiresAt": "2026-12-31T14:20:53.591Z",
-  "nonce": "8cb51e6a07559f828498133212faff14",
+  "wsUrl": "wss://intake-bring-burns-distribution.trycloudflare.com",
+  "httpUrl": "https://intake-bring-burns-distribution.trycloudflare.com",
+  "updatedAt": "2026-12-01T14:21:29.630Z",
+  "expiresAt": "2026-12-31T14:21:29.630Z",
+  "nonce": "a8ae52b1fbc47259bc4fad18fbec1e82",
   "payload": {
-    "wsUrl": "wss://moore-medicines-aud-garmin.trycloudflare.com",
-    "httpUrl": "https://moore-medicines-aud-garmin.trycloudflare.com",
-    "issuedAt": "2026-12-01T14:20:53.591Z",
-    "expiresAt": "2026-12-31T14:20:53.591Z",
-    "nonce": "8cb51e6a07559f828498133212faff14"
+    "wsUrl": "wss://intake-bring-burns-distribution.trycloudflare.com",
+    "httpUrl": "https://intake-bring-burns-distribution.trycloudflare.com",
+    "issuedAt": "2026-12-01T14:21:29.630Z",
+    "expiresAt": "2026-12-31T14:21:29.630Z",
+    "nonce": "a8ae52b1fbc47259bc4fad18fbec1e82"
   },
-  "signature": "n0/Q2RdqMz7em0+2rAE1IuVk0Hn2Yr+MqUNrJJ20gfYZtnCbTfR6kNarQLE0Oe3IVfSIkrWg/x659AQp1gz5dw==",
+  "signature": "DIOgvhEkjQgBlL1UQPc+GaXhmWeUHm7k28Urg6a3+sf4pMURPAPTTVnxlYoC+G8/8+VedcWHpm6TpNXCwkXhfw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

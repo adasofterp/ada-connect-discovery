@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://trails-myers-riding-kingston.trycloudflare.com",
-  "httpUrl": "https://trails-myers-riding-kingston.trycloudflare.com",
-  "updatedAt": "2026-12-01T15:35:07.044Z",
-  "expiresAt": "2026-12-31T15:35:07.044Z",
-  "nonce": "64c2ea2bff41690efc7c43df8bfb5201",
+  "wsUrl": "wss://ict-than-pittsburgh-levitra.trycloudflare.com",
+  "httpUrl": "https://ict-than-pittsburgh-levitra.trycloudflare.com",
+  "updatedAt": "2026-12-01T15:35:47.470Z",
+  "expiresAt": "2026-12-31T15:35:47.470Z",
+  "nonce": "7830c6da9d7155fbfb2432353919247e",
   "payload": {
-    "wsUrl": "wss://trails-myers-riding-kingston.trycloudflare.com",
-    "httpUrl": "https://trails-myers-riding-kingston.trycloudflare.com",
-    "issuedAt": "2026-12-01T15:35:07.044Z",
-    "expiresAt": "2026-12-31T15:35:07.044Z",
-    "nonce": "64c2ea2bff41690efc7c43df8bfb5201"
+    "wsUrl": "wss://ict-than-pittsburgh-levitra.trycloudflare.com",
+    "httpUrl": "https://ict-than-pittsburgh-levitra.trycloudflare.com",
+    "issuedAt": "2026-12-01T15:35:47.470Z",
+    "expiresAt": "2026-12-31T15:35:47.470Z",
+    "nonce": "7830c6da9d7155fbfb2432353919247e"
   },
-  "signature": "NyA4glUQ3n/yoj19hmBcfpKbkQumfU0gMOFXBrznI8ACk7Iyd7tGkoeCNFgvonyun36Gj6Caef8KntggJU6WFA==",
+  "signature": "LSyogwjq2qIFSsTYeTwvA+ro2IIQOmeKfiryXX/bsIcG3x5X5kM1JCxIf/nb1GYPyvcUCdHyR4A5o/73o2KfIg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://instrumentation-liberty-realize-inside.trycloudflare.com",
-  "httpUrl": "https://instrumentation-liberty-realize-inside.trycloudflare.com",
-  "updatedAt": "2026-12-01T01:42:07.646Z",
-  "expiresAt": "2026-12-31T01:42:07.646Z",
-  "nonce": "8dede1ce89984873f174e24f7653e7c7",
+  "wsUrl": "wss://financial-upgrades-mag-scholars.trycloudflare.com",
+  "httpUrl": "https://financial-upgrades-mag-scholars.trycloudflare.com",
+  "updatedAt": "2026-12-01T01:47:21.967Z",
+  "expiresAt": "2026-12-31T01:47:21.967Z",
+  "nonce": "dd4b0c35773c1be6ed279e42c552458e",
   "payload": {
-    "wsUrl": "wss://instrumentation-liberty-realize-inside.trycloudflare.com",
-    "httpUrl": "https://instrumentation-liberty-realize-inside.trycloudflare.com",
-    "issuedAt": "2026-12-01T01:42:07.646Z",
-    "expiresAt": "2026-12-31T01:42:07.646Z",
-    "nonce": "8dede1ce89984873f174e24f7653e7c7"
+    "wsUrl": "wss://financial-upgrades-mag-scholars.trycloudflare.com",
+    "httpUrl": "https://financial-upgrades-mag-scholars.trycloudflare.com",
+    "issuedAt": "2026-12-01T01:47:21.967Z",
+    "expiresAt": "2026-12-31T01:47:21.967Z",
+    "nonce": "dd4b0c35773c1be6ed279e42c552458e"
   },
-  "signature": "0z0OZEYKjLBXjouWeSO2JRJgZZnyg+/K5xbkGYuqGxsLiQPeCOIoRkjeQQhYivH+7AVSya5xAkmQf2aBylu7PQ==",
+  "signature": "/n+4L2nnZj3p6ltSiJzlJAIFkl3jj0I7MbjY9UMTHMoE6Hr/Jbd7dHsb8NaihoTR6mf7APaj6gy/5qqv650msw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

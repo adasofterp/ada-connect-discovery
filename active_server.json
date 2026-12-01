@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://translations-alloy-favorites-commission.trycloudflare.com",
-  "httpUrl": "https://translations-alloy-favorites-commission.trycloudflare.com",
-  "updatedAt": "2026-12-01T00:56:45.131Z",
-  "expiresAt": "2026-12-31T00:56:45.131Z",
-  "nonce": "be4cd6f8e9e6f80302f95eb0cb24c173",
+  "wsUrl": "wss://throughout-jail-politics-lab.trycloudflare.com",
+  "httpUrl": "https://throughout-jail-politics-lab.trycloudflare.com",
+  "updatedAt": "2026-12-01T01:07:09.660Z",
+  "expiresAt": "2026-12-31T01:07:09.660Z",
+  "nonce": "e93898d13446c33422d678bcb1c5b977",
   "payload": {
-    "wsUrl": "wss://translations-alloy-favorites-commission.trycloudflare.com",
-    "httpUrl": "https://translations-alloy-favorites-commission.trycloudflare.com",
-    "issuedAt": "2026-12-01T00:56:45.131Z",
-    "expiresAt": "2026-12-31T00:56:45.131Z",
-    "nonce": "be4cd6f8e9e6f80302f95eb0cb24c173"
+    "wsUrl": "wss://throughout-jail-politics-lab.trycloudflare.com",
+    "httpUrl": "https://throughout-jail-politics-lab.trycloudflare.com",
+    "issuedAt": "2026-12-01T01:07:09.660Z",
+    "expiresAt": "2026-12-31T01:07:09.660Z",
+    "nonce": "e93898d13446c33422d678bcb1c5b977"
   },
-  "signature": "PxafUQYwVWtUy1MScHUNPbiLFA4RAyf0Zk1LuPNKc1bEm1nerKNQKdseH58Mw5J9ljnPQF5B4O1mpSRiF9Ybuw==",
+  "signature": "ZqE0FCiXMRMPEVoAkAgBYnTihUHElv7PheHjXhZ/d+IHNWMLz0HVBdO00kC/Oel+efUjo2ohOxtxN03sGbw3Ww==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

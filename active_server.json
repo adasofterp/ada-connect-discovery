@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://dress-resolve-ctrl-formats.trycloudflare.com",
-  "httpUrl": "https://dress-resolve-ctrl-formats.trycloudflare.com",
-  "updatedAt": "2026-12-01T01:17:33.389Z",
-  "expiresAt": "2026-12-31T01:17:33.389Z",
-  "nonce": "03983969ee65384d835e541ee1c32ea0",
+  "wsUrl": "wss://proud-pencil-moderate-mountains.trycloudflare.com",
+  "httpUrl": "https://proud-pencil-moderate-mountains.trycloudflare.com",
+  "updatedAt": "2026-12-01T01:26:33.107Z",
+  "expiresAt": "2026-12-31T01:26:33.107Z",
+  "nonce": "3ed94e9f7b26c198b74021c9082e773e",
   "payload": {
-    "wsUrl": "wss://dress-resolve-ctrl-formats.trycloudflare.com",
-    "httpUrl": "https://dress-resolve-ctrl-formats.trycloudflare.com",
-    "issuedAt": "2026-12-01T01:17:33.389Z",
-    "expiresAt": "2026-12-31T01:17:33.389Z",
-    "nonce": "03983969ee65384d835e541ee1c32ea0"
+    "wsUrl": "wss://proud-pencil-moderate-mountains.trycloudflare.com",
+    "httpUrl": "https://proud-pencil-moderate-mountains.trycloudflare.com",
+    "issuedAt": "2026-12-01T01:26:33.107Z",
+    "expiresAt": "2026-12-31T01:26:33.107Z",
+    "nonce": "3ed94e9f7b26c198b74021c9082e773e"
   },
-  "signature": "D3mdOpwH3yasweDyUUoo1Yf8p9LIM9BNR1o0qRx6JRYWnQKabvbvm7PMXCqEk/s2JldwNEO7Uyy0q4aLK3WWLA==",
+  "signature": "lorojzzlIY3nTJqwmZ26xqU4NN2QCXmswlwtBrDO6lGiw2aWk8TJ4s4vFQlZoYaTq01XpwLs/dDWE6jj2pMHjA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://behaviour-shoot-diploma-covered.trycloudflare.com",
-  "httpUrl": "https://behaviour-shoot-diploma-covered.trycloudflare.com",
-  "updatedAt": "2026-12-01T03:14:51.475Z",
-  "expiresAt": "2026-12-31T03:14:51.475Z",
-  "nonce": "9c2cfbdedb021ea6b23f3d3f86dd924c",
+  "wsUrl": "wss://efficiency-acceptance-investigation-willing.trycloudflare.com",
+  "httpUrl": "https://efficiency-acceptance-investigation-willing.trycloudflare.com",
+  "updatedAt": "2026-12-01T03:25:16.193Z",
+  "expiresAt": "2026-12-31T03:25:16.193Z",
+  "nonce": "46784da1dbd817c7851ea1520b8739a3",
   "payload": {
-    "wsUrl": "wss://behaviour-shoot-diploma-covered.trycloudflare.com",
-    "httpUrl": "https://behaviour-shoot-diploma-covered.trycloudflare.com",
-    "issuedAt": "2026-12-01T03:14:51.475Z",
-    "expiresAt": "2026-12-31T03:14:51.475Z",
-    "nonce": "9c2cfbdedb021ea6b23f3d3f86dd924c"
+    "wsUrl": "wss://efficiency-acceptance-investigation-willing.trycloudflare.com",
+    "httpUrl": "https://efficiency-acceptance-investigation-willing.trycloudflare.com",
+    "issuedAt": "2026-12-01T03:25:16.193Z",
+    "expiresAt": "2026-12-31T03:25:16.193Z",
+    "nonce": "46784da1dbd817c7851ea1520b8739a3"
   },
-  "signature": "XJA5PV0qFIPUOvpCNvcYz9jdj5Rf9WGxmqFqRqxYZSmeuF4NL+aYgvJaPl4RRvgffko80Gvp80RK2CoPz8B+Pg==",
+  "signature": "bscHY6j+719cjDb6NfMwESFwuJVWmpH5rzrK73QGeO9Hj0OajN87qaDt5an+vh9LZC50OAF13xQ9O1K0HU1M5Q==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

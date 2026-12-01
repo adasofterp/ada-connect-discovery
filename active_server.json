@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://locate-coordinate-leisure-justice.trycloudflare.com",
-  "httpUrl": "https://locate-coordinate-leisure-justice.trycloudflare.com",
-  "updatedAt": "2026-12-01T04:15:20.750Z",
-  "expiresAt": "2026-12-31T04:15:20.750Z",
-  "nonce": "fbc8e97e0b6426e4c0f1bd7aebd780c8",
+  "wsUrl": "wss://happy-holiday-var-gilbert.trycloudflare.com",
+  "httpUrl": "https://happy-holiday-var-gilbert.trycloudflare.com",
+  "updatedAt": "2026-12-01T04:25:45.555Z",
+  "expiresAt": "2026-12-31T04:25:45.555Z",
+  "nonce": "44a2aa32de9f088bb12d0007ad6c42dd",
   "payload": {
-    "wsUrl": "wss://locate-coordinate-leisure-justice.trycloudflare.com",
-    "httpUrl": "https://locate-coordinate-leisure-justice.trycloudflare.com",
-    "issuedAt": "2026-12-01T04:15:20.750Z",
-    "expiresAt": "2026-12-31T04:15:20.750Z",
-    "nonce": "fbc8e97e0b6426e4c0f1bd7aebd780c8"
+    "wsUrl": "wss://happy-holiday-var-gilbert.trycloudflare.com",
+    "httpUrl": "https://happy-holiday-var-gilbert.trycloudflare.com",
+    "issuedAt": "2026-12-01T04:25:45.555Z",
+    "expiresAt": "2026-12-31T04:25:45.555Z",
+    "nonce": "44a2aa32de9f088bb12d0007ad6c42dd"
   },
-  "signature": "skuf2COGwhgQ/YMxx2dWhIQk6Tzkiq2tuCRJ1JLKwgj2pJrGihlph5qBzKX4k6zbwBlnP8J6X1tEV5rEt22ysg==",
+  "signature": "BVg+8DWAIQMwKQ8/0Fjn9doy5CM+rbPS8Kg1vL7ja2lhsMf8ZMzLU1Ge1SonxKWQrlN7UDyWvzlGnzMJzP8NxA==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

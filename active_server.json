@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://medicine-expiration-gossip-latinas.trycloudflare.com",
-  "httpUrl": "https://medicine-expiration-gossip-latinas.trycloudflare.com",
-  "updatedAt": "2026-12-01T04:52:39.641Z",
-  "expiresAt": "2026-12-31T04:52:39.641Z",
-  "nonce": "967d62724a0e98d29f7d1f3a6aaf263f",
+  "wsUrl": "wss://loads-princess-remove-input.trycloudflare.com",
+  "httpUrl": "https://loads-princess-remove-input.trycloudflare.com",
+  "updatedAt": "2026-12-01T05:03:15.213Z",
+  "expiresAt": "2026-12-31T05:03:15.213Z",
+  "nonce": "be2a2d6f9b91318a0dc7b87032517dbc",
   "payload": {
-    "wsUrl": "wss://medicine-expiration-gossip-latinas.trycloudflare.com",
-    "httpUrl": "https://medicine-expiration-gossip-latinas.trycloudflare.com",
-    "issuedAt": "2026-12-01T04:52:39.641Z",
-    "expiresAt": "2026-12-31T04:52:39.641Z",
-    "nonce": "967d62724a0e98d29f7d1f3a6aaf263f"
+    "wsUrl": "wss://loads-princess-remove-input.trycloudflare.com",
+    "httpUrl": "https://loads-princess-remove-input.trycloudflare.com",
+    "issuedAt": "2026-12-01T05:03:15.213Z",
+    "expiresAt": "2026-12-31T05:03:15.213Z",
+    "nonce": "be2a2d6f9b91318a0dc7b87032517dbc"
   },
-  "signature": "2OsLhex3hqGrUIdVsd3K6Bn+QB13hxAwFKWO0Op8UnJ9aiqNzsgWI2+nacUGYBLNgPNdTFjv22fz/T9F8MVSaw==",
+  "signature": "ZxgQstawsQw6br/P6WqDgoS+YsYs6WZrJ6F0xH6R2mDQKtPBL3d1vVUSdkfd/vKBfYwdT7luApf4J/zoKhOlRg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

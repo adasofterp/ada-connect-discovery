@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://stood-ringtones-occasions-ccd.trycloudflare.com",
-  "httpUrl": "https://stood-ringtones-occasions-ccd.trycloudflare.com",
-  "updatedAt": "2026-12-01T04:31:53.492Z",
-  "expiresAt": "2026-12-31T04:31:53.492Z",
-  "nonce": "e5954088f8217f181e5d24d6b752fc85",
+  "wsUrl": "wss://point-yet-riding-documentation.trycloudflare.com",
+  "httpUrl": "https://point-yet-riding-documentation.trycloudflare.com",
+  "updatedAt": "2026-12-01T04:42:15.149Z",
+  "expiresAt": "2026-12-31T04:42:15.149Z",
+  "nonce": "a63fc00c9710f8c7da5082a014805e8b",
   "payload": {
-    "wsUrl": "wss://stood-ringtones-occasions-ccd.trycloudflare.com",
-    "httpUrl": "https://stood-ringtones-occasions-ccd.trycloudflare.com",
-    "issuedAt": "2026-12-01T04:31:53.492Z",
-    "expiresAt": "2026-12-31T04:31:53.492Z",
-    "nonce": "e5954088f8217f181e5d24d6b752fc85"
+    "wsUrl": "wss://point-yet-riding-documentation.trycloudflare.com",
+    "httpUrl": "https://point-yet-riding-documentation.trycloudflare.com",
+    "issuedAt": "2026-12-01T04:42:15.149Z",
+    "expiresAt": "2026-12-31T04:42:15.149Z",
+    "nonce": "a63fc00c9710f8c7da5082a014805e8b"
   },
-  "signature": "R3dUgd8S43ljdGrnBTtbRYAOm3sqx9zKR3OJReBBGDXBE/S3Eue6qDnkIai2W7BZSNYhnIwZ2PzPHjycAV6j7A==",
+  "signature": "PKC1X97XYmyJ7Pcliz/fLN7f8bop4xZlNJwt6nEO98SfzY8OFNsVFgiRAI8TVdv4s6eYcyUPHg2V3IISyON8pw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

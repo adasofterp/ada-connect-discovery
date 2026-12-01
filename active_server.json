@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://passengers-sean-peaceful-manhattan.trycloudflare.com",
-  "httpUrl": "https://passengers-sean-peaceful-manhattan.trycloudflare.com",
-  "updatedAt": "2026-12-01T02:48:24.404Z",
-  "expiresAt": "2026-12-31T02:48:24.404Z",
-  "nonce": "572462266da7eb41c459d538a25dc2a5",
+  "wsUrl": "wss://decor-funeral-newfoundland-pizza.trycloudflare.com",
+  "httpUrl": "https://decor-funeral-newfoundland-pizza.trycloudflare.com",
+  "updatedAt": "2026-12-01T03:09:13.107Z",
+  "expiresAt": "2026-12-31T03:09:13.107Z",
+  "nonce": "84246a50fcdd1407cd476cd5d42625cb",
   "payload": {
-    "wsUrl": "wss://passengers-sean-peaceful-manhattan.trycloudflare.com",
-    "httpUrl": "https://passengers-sean-peaceful-manhattan.trycloudflare.com",
-    "issuedAt": "2026-12-01T02:48:24.404Z",
-    "expiresAt": "2026-12-31T02:48:24.404Z",
-    "nonce": "572462266da7eb41c459d538a25dc2a5"
+    "wsUrl": "wss://decor-funeral-newfoundland-pizza.trycloudflare.com",
+    "httpUrl": "https://decor-funeral-newfoundland-pizza.trycloudflare.com",
+    "issuedAt": "2026-12-01T03:09:13.107Z",
+    "expiresAt": "2026-12-31T03:09:13.107Z",
+    "nonce": "84246a50fcdd1407cd476cd5d42625cb"
   },
-  "signature": "8TX4vjjMSjy+bXSFrgJzCSN+htxLRVaYZ7zrBOkqiJWE+NYW3aoNXq/xh8tBvEtQJ3IGOwQ4xIExx9yJCzsoiQ==",
+  "signature": "Q71570wmUA2bpikLvB6aza25fG9ya+NlcEsjRAQUpzr8sILU5OXbqj+wCBgtFYyFtpbuv2UkotdYcvDivX9r7A==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

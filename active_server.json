@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://erp-reservoir-additionally-performs.trycloudflare.com",
-  "httpUrl": "https://erp-reservoir-additionally-performs.trycloudflare.com",
-  "updatedAt": "2026-12-01T04:04:58.086Z",
-  "expiresAt": "2026-12-31T04:04:58.086Z",
-  "nonce": "c0c67a1584e96385ed1256b4f2a23641",
+  "wsUrl": "wss://locate-coordinate-leisure-justice.trycloudflare.com",
+  "httpUrl": "https://locate-coordinate-leisure-justice.trycloudflare.com",
+  "updatedAt": "2026-12-01T04:15:20.750Z",
+  "expiresAt": "2026-12-31T04:15:20.750Z",
+  "nonce": "fbc8e97e0b6426e4c0f1bd7aebd780c8",
   "payload": {
-    "wsUrl": "wss://erp-reservoir-additionally-performs.trycloudflare.com",
-    "httpUrl": "https://erp-reservoir-additionally-performs.trycloudflare.com",
-    "issuedAt": "2026-12-01T04:04:58.086Z",
-    "expiresAt": "2026-12-31T04:04:58.086Z",
-    "nonce": "c0c67a1584e96385ed1256b4f2a23641"
+    "wsUrl": "wss://locate-coordinate-leisure-justice.trycloudflare.com",
+    "httpUrl": "https://locate-coordinate-leisure-justice.trycloudflare.com",
+    "issuedAt": "2026-12-01T04:15:20.750Z",
+    "expiresAt": "2026-12-31T04:15:20.750Z",
+    "nonce": "fbc8e97e0b6426e4c0f1bd7aebd780c8"
   },
-  "signature": "W0MaqJWlVHHO+NPpriFRPVjc/LiRnE7S/NR/Oqn+FcM4XbdmJZ02EUsLzFmymB5sAkxKl73LJmglNhKCN6v4+g==",
+  "signature": "skuf2COGwhgQ/YMxx2dWhIQk6Tzkiq2tuCRJ1JLKwgj2pJrGihlph5qBzKX4k6zbwBlnP8J6X1tEV5rEt22ysg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

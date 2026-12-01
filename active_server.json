@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://variations-regularly-delicious-close.trycloudflare.com",
-  "httpUrl": "https://variations-regularly-delicious-close.trycloudflare.com",
-  "updatedAt": "2026-12-01T02:37:58.612Z",
-  "expiresAt": "2026-12-31T02:37:58.612Z",
-  "nonce": "3d9f0ac510919534f1359de40735580a",
+  "wsUrl": "wss://passengers-sean-peaceful-manhattan.trycloudflare.com",
+  "httpUrl": "https://passengers-sean-peaceful-manhattan.trycloudflare.com",
+  "updatedAt": "2026-12-01T02:48:24.404Z",
+  "expiresAt": "2026-12-31T02:48:24.404Z",
+  "nonce": "572462266da7eb41c459d538a25dc2a5",
   "payload": {
-    "wsUrl": "wss://variations-regularly-delicious-close.trycloudflare.com",
-    "httpUrl": "https://variations-regularly-delicious-close.trycloudflare.com",
-    "issuedAt": "2026-12-01T02:37:58.612Z",
-    "expiresAt": "2026-12-31T02:37:58.612Z",
-    "nonce": "3d9f0ac510919534f1359de40735580a"
+    "wsUrl": "wss://passengers-sean-peaceful-manhattan.trycloudflare.com",
+    "httpUrl": "https://passengers-sean-peaceful-manhattan.trycloudflare.com",
+    "issuedAt": "2026-12-01T02:48:24.404Z",
+    "expiresAt": "2026-12-31T02:48:24.404Z",
+    "nonce": "572462266da7eb41c459d538a25dc2a5"
   },
-  "signature": "eHEPYVWb9anNqNnFjrzW4YRXFqYRLlwOLJoLksEzMut0w8AMm8GpNQR7T4cX+W/auSZWu+fIvf54OP8pJYVELQ==",
+  "signature": "8TX4vjjMSjy+bXSFrgJzCSN+htxLRVaYZ7zrBOkqiJWE+NYW3aoNXq/xh8tBvEtQJ3IGOwQ4xIExx9yJCzsoiQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://intake-bring-burns-distribution.trycloudflare.com",
-  "httpUrl": "https://intake-bring-burns-distribution.trycloudflare.com",
-  "updatedAt": "2026-12-01T14:21:29.630Z",
-  "expiresAt": "2026-12-31T14:21:29.630Z",
-  "nonce": "a8ae52b1fbc47259bc4fad18fbec1e82",
+  "wsUrl": "wss://api.trycloudflare.com",
+  "httpUrl": "https://api.trycloudflare.com",
+  "updatedAt": "2026-12-01T15:33:52.226Z",
+  "expiresAt": "2026-12-31T15:33:52.226Z",
+  "nonce": "9a6d952146187146fe6eafe8d81bc388",
   "payload": {
-    "wsUrl": "wss://intake-bring-burns-distribution.trycloudflare.com",
-    "httpUrl": "https://intake-bring-burns-distribution.trycloudflare.com",
-    "issuedAt": "2026-12-01T14:21:29.630Z",
-    "expiresAt": "2026-12-31T14:21:29.630Z",
-    "nonce": "a8ae52b1fbc47259bc4fad18fbec1e82"
+    "wsUrl": "wss://api.trycloudflare.com",
+    "httpUrl": "https://api.trycloudflare.com",
+    "issuedAt": "2026-12-01T15:33:52.226Z",
+    "expiresAt": "2026-12-31T15:33:52.226Z",
+    "nonce": "9a6d952146187146fe6eafe8d81bc388"
   },
-  "signature": "DIOgvhEkjQgBlL1UQPc+GaXhmWeUHm7k28Urg6a3+sf4pMURPAPTTVnxlYoC+G8/8+VedcWHpm6TpNXCwkXhfw==",
+  "signature": "CM9uyVc0KCHsmGXDt3kcBc8nUlKLnySNaGWaGpcn0UejDjy4RuR/iQEnDtKXJXmnLKsNzJTUAywtfrIn4xGkHw==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

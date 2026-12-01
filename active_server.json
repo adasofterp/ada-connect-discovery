@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://ict-than-pittsburgh-levitra.trycloudflare.com",
-  "httpUrl": "https://ict-than-pittsburgh-levitra.trycloudflare.com",
-  "updatedAt": "2026-12-01T15:35:47.470Z",
-  "expiresAt": "2026-12-31T15:35:47.470Z",
-  "nonce": "7830c6da9d7155fbfb2432353919247e",
+  "wsUrl": "wss://obligation-eight-expanded-ethical.trycloudflare.com",
+  "httpUrl": "https://obligation-eight-expanded-ethical.trycloudflare.com",
+  "updatedAt": "2026-12-01T15:36:26.901Z",
+  "expiresAt": "2026-12-31T15:36:26.901Z",
+  "nonce": "ce788151c44bd73492d08082fbb24dde",
   "payload": {
-    "wsUrl": "wss://ict-than-pittsburgh-levitra.trycloudflare.com",
-    "httpUrl": "https://ict-than-pittsburgh-levitra.trycloudflare.com",
-    "issuedAt": "2026-12-01T15:35:47.470Z",
-    "expiresAt": "2026-12-31T15:35:47.470Z",
-    "nonce": "7830c6da9d7155fbfb2432353919247e"
+    "wsUrl": "wss://obligation-eight-expanded-ethical.trycloudflare.com",
+    "httpUrl": "https://obligation-eight-expanded-ethical.trycloudflare.com",
+    "issuedAt": "2026-12-01T15:36:26.901Z",
+    "expiresAt": "2026-12-31T15:36:26.901Z",
+    "nonce": "ce788151c44bd73492d08082fbb24dde"
   },
-  "signature": "LSyogwjq2qIFSsTYeTwvA+ro2IIQOmeKfiryXX/bsIcG3x5X5kM1JCxIf/nb1GYPyvcUCdHyR4A5o/73o2KfIg==",
+  "signature": "uljRKoFKdct4nWahB2kX8qwz9C0Xs0xdTdDhbBNGTv5gyXajlKGRvMB+jzmuSt/pit8/foizIGOc3EiV9c50BQ==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://short-elementary-rotation-ethnic.trycloudflare.com",
-  "httpUrl": "https://short-elementary-rotation-ethnic.trycloudflare.com",
-  "updatedAt": "2026-12-02T10:18:13.774Z",
-  "expiresAt": "2027-01-01T10:18:13.774Z",
-  "nonce": "ca2a86c56919f197f02a791f7bdbbb64",
+  "wsUrl": "wss://connect.adasoftddm.com",
+  "httpUrl": "https://connect.adasoftddm.com",
+  "updatedAt": "2026-12-02T11:34:32.972Z",
+  "expiresAt": "2036-11-29T11:34:32.977Z",
+  "nonce": "176c8795d9d4e06046a0ab5bc59dfaf3",
   "payload": {
-    "wsUrl": "wss://short-elementary-rotation-ethnic.trycloudflare.com",
-    "httpUrl": "https://short-elementary-rotation-ethnic.trycloudflare.com",
-    "issuedAt": "2026-12-02T10:18:13.774Z",
-    "expiresAt": "2027-01-01T10:18:13.774Z",
-    "nonce": "ca2a86c56919f197f02a791f7bdbbb64"
+    "wsUrl": "wss://connect.adasoftddm.com",
+    "httpUrl": "https://connect.adasoftddm.com",
+    "issuedAt": "2026-12-02T11:34:32.972Z",
+    "expiresAt": "2036-11-29T11:34:32.977Z",
+    "nonce": "176c8795d9d4e06046a0ab5bc59dfaf3"
   },
-  "signature": "Dq5us5+Kz/ROYkImeXbeAOer7dp73wxN1Rfw6yVkDZH8Wb6N2SfPYMo6Ef+ctBGxYJ5T85m3tm0SbnRO0TfKng==",
+  "signature": "nrnzwAnzcaCYNsJsgvlOAnw6/D29abllPcBeLbNlO4E+rBj5KQCJC88aqd+h1JS53ciKwI1Xxh/ffq7VEebR9g==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

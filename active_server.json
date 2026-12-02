@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://api.trycloudflare.com",
-  "httpUrl": "https://api.trycloudflare.com",
-  "updatedAt": "2026-12-02T09:20:49.977Z",
-  "expiresAt": "2027-01-01T09:20:49.977Z",
-  "nonce": "8c273d75588c6248528a67c4f0d36819",
+  "wsUrl": "wss://dale-realized-extension-pierce.trycloudflare.com",
+  "httpUrl": "https://dale-realized-extension-pierce.trycloudflare.com",
+  "updatedAt": "2026-12-02T09:30:31.371Z",
+  "expiresAt": "2027-01-01T09:30:31.371Z",
+  "nonce": "348bf83630e706930b1ce82771a64d3d",
   "payload": {
-    "wsUrl": "wss://api.trycloudflare.com",
-    "httpUrl": "https://api.trycloudflare.com",
-    "issuedAt": "2026-12-02T09:20:49.977Z",
-    "expiresAt": "2027-01-01T09:20:49.977Z",
-    "nonce": "8c273d75588c6248528a67c4f0d36819"
+    "wsUrl": "wss://dale-realized-extension-pierce.trycloudflare.com",
+    "httpUrl": "https://dale-realized-extension-pierce.trycloudflare.com",
+    "issuedAt": "2026-12-02T09:30:31.371Z",
+    "expiresAt": "2027-01-01T09:30:31.371Z",
+    "nonce": "348bf83630e706930b1ce82771a64d3d"
   },
-  "signature": "PWN21XkrLSVltAzoFVXV1E4NgTJcT6S7nwD7NI92k0yI3NPRFCjwIu1Kpws6tH7HgDBTsPb9j/ud7Y1b5ykbxg==",
+  "signature": "sZf3VqKT+yp51JPTJnr5wpybQh23m4qh2+IOQtR+2G6kHUFTsfHWHGthlZQOABN7Rp8a+v8+o3/yopx/KroF/g==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",

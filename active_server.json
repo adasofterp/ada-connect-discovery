@@ -1,17 +1,17 @@
 {
-  "wsUrl": "wss://reggae-entitled-commands-sleeve.trycloudflare.com",
-  "httpUrl": "https://reggae-entitled-commands-sleeve.trycloudflare.com",
-  "updatedAt": "2026-12-02T09:35:48.333Z",
-  "expiresAt": "2027-01-01T09:35:48.333Z",
-  "nonce": "601e88170dd65364e84c7cb22dc64fae",
+  "wsUrl": "wss://short-elementary-rotation-ethnic.trycloudflare.com",
+  "httpUrl": "https://short-elementary-rotation-ethnic.trycloudflare.com",
+  "updatedAt": "2026-12-02T09:52:42.283Z",
+  "expiresAt": "2027-01-01T09:52:42.283Z",
+  "nonce": "1d39798b4ee983f66b9627b6223fe15b",
   "payload": {
-    "wsUrl": "wss://reggae-entitled-commands-sleeve.trycloudflare.com",
-    "httpUrl": "https://reggae-entitled-commands-sleeve.trycloudflare.com",
-    "issuedAt": "2026-12-02T09:35:48.333Z",
-    "expiresAt": "2027-01-01T09:35:48.333Z",
-    "nonce": "601e88170dd65364e84c7cb22dc64fae"
+    "wsUrl": "wss://short-elementary-rotation-ethnic.trycloudflare.com",
+    "httpUrl": "https://short-elementary-rotation-ethnic.trycloudflare.com",
+    "issuedAt": "2026-12-02T09:52:42.283Z",
+    "expiresAt": "2027-01-01T09:52:42.283Z",
+    "nonce": "1d39798b4ee983f66b9627b6223fe15b"
   },
-  "signature": "ZPvfNl+nA7pESol8Fz9DhMzvAGp922fVgdQA9zmWgQNNgNUcyWzpeSCixu9h+TtMd5zVqsVOrCTXyV6tYKL+7A==",
+  "signature": "7Gd/gapyx4mkAYN4vDqSK+hUenaGoMVlpKO9Ahm8WhgB8niTTAMWwbX9AONXWsP5JhAPdxPwxhR1aFXjU9bDBg==",
   "algorithm": "ECDSA_P256_SHA256_P1363",
   "latestClientVersion": "1.5.0",
   "exeSha256": "FC52029142356923E1B529A68D2BE5B53D6DE856776771EADD896B8F31078C66",
